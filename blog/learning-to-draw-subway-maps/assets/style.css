@@ -7,3 +7,5 @@
 @media print{body{background:white;color:black;font-size:12pt}.site-nav,.contents,.demo-controls,footer,.gallery-tabs{display:none}.masthead{padding-top:20px}h1{font-size:44pt}.article,.hero{margin:0}.article{display:block;max-width:100%}.article h2{font-size:24pt}.article h3{font-size:19pt}.wide,.hero,.architecture,.training-flow,.decoder-demo{break-inside:avoid}figcaption{font-size:10pt}.article a{color:inherit;text-decoration:none}.article h2,.article h3{break-after:avoid}}
 
 .article>.flow-figure{max-width:900px;width:100%;justify-self:center}.flow-figure img{height:auto}.flow-figure figcaption{padding:0 18px}.contents{font-size:14px}html{scroll-padding-top:24px}
+
+@media(min-width:900px){.masthead h1{font-size:clamp(44px,5.2vw,78px);white-space:nowrap}.masthead .dek{font-size:clamp(20px,1.8vw,25px);white-space:nowrap}}
