@@ -1,10 +1,10 @@
 # Learning to draw subway maps
 
-Jia Hao Liang · November 29, 2026 · Research notebook
+Jia Hao Liang · November 30, 2026 · Research notebook
 
 ![Boston geography and the structured model output](assets/boston.svg)
 
-Boston, redrawn. Geographic input and a frozen intermediate output; Boston is excluded from training.
+Boston, redrawn. Geographic input and the development-selected 41,000-update output; Boston is excluded from training.
 
 <!-- The header and opening figure live in template.html. This file contains editable article prose. -->
 
@@ -16,7 +16,7 @@ The Boston T map was the starting point for this project. Comparing its schemati
 
 The task is to redraw an existing system. Every station, connection and route must survive. Within those constraints, the model can move stations and introduce bends between them. I care about long straight sections, useful spacing, clear transfers and a recognizable overall geography. Matching one designer’s coordinates is only a possible means of learning those habits.
 
-This post follows the experiments that led to the current model, a conditional graph diffusion model with a structured geometric decoder. There are promising early drawings, including Boston above. There are also regressions, and they matter to the argument. This is an account of a model in development.
+This post follows the experiments that led to the current model, a conditional graph diffusion model with a structured geometric decoder. Boston above is from the checkpoint selected on the development networks. The results are encouraging, but uneven. This post records the November 30 results, including what improved and what still fails.
 
 ## What makes the problem difficult
 
@@ -32,13 +32,15 @@ These trade-offs are established problems in metro-map drawing. [KIT’s work on
 
 ### Start with the drawings
 
-The opening Boston example comes from the repaired structured control at 21,250 updates. Below are London, Hong Kong, New York and Nanjing from that same frozen checkpoint. These networks expose different difficulties, from long suburban branches to dense interchanges. Straight sections alone do not settle how the whole map should fit together.
+The opening Boston example comes from the development-selected structured control at 41,000 updates. It retains all 124 input stations and 125 connections, with no measured crossings in this sample. Below are London, Hong Kong, New York and Nanjing from that same frozen checkpoint. These networks expose different difficulties, from long suburban branches to dense interchanges. Straight sections alone do not settle how the whole map should fit together.
 
 ![London geographic network and generated map](assets/london.svg)
 
 London from the frozen structured-control checkpoint. See the web article for Hong Kong, New York and Nanjing.
 
-The larger networks remain difficult. On these samples, the audit counts 98 introduced crossing pairs in London and 192 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
+The [full map gallery](gallery/) contains **114 network snapshots** from the same checkpoint. Search by city, inspect the geographic input beside the generated drawing, or explore the coverage map. Training networks and reserved cities are labeled separately. The collection includes difficult results, rather than only the most attractive examples.
+
+The larger networks remain difficult. On these samples, the audit counts 90 introduced crossing pairs in London and 142 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
 
 These examples have different relationships to training. Hong Kong contributes geographic training data, and Nanjing contributes a local human-layout example. London and New York are additional inference inputs. This selection is an inspection of model behavior, not a controlled generalization benchmark. The figures use saved model coordinates and paths, with no manual straightening. Both panels in each pair share a scale and orientation. Station labels are omitted to make the geometry visible; automated label placement is still unfinished.
 
@@ -47,15 +49,22 @@ There is an essential baseline. The geometric decoder already knows how to const
 ![Boston geography and the untrained structured decoder](assets/boston-initial.svg)
 The same decoder before training. Its allowed directions are built in. Training must improve how it arranges route sections, rather than receive credit for the existence of straight segments.
 
-For context, the original structured run was evaluated on seven development networks and two fixed sampling seeds. In that earlier run, the mean geometry cost drops from 0.561 to 0.523 at 1,000 updates. The measured crossing count falls from 46 to 32. At 2,000 updates, however, the cost rises to 0.583 and crossings rise to 48. The attractive examples do not establish a stable improvement across training.
+The strongest saved control checkpoint is at **41,000 updates**. On the same seven development networks and two fixed sampling seeds, it reduces measured crossings from 42 at 17,000 updates to 30, and very close station pairs from 16 to 5. Its base geometry cost falls from 0.578 to 0.499. It also passes the combined checkpoint-selection rule, which checks per-network regressions before average scores.
 
-| Updates | Geometry cost ↓ | Crossings ↓ | Human denoising MSE ↓ |
-| --- | --- | --- | --- |
-| 0 | 0.561 | 46 | 0.0995 |
-| 1,000 | 0.523 | 32 | 0.0991 |
-| 2,000 | 0.583 | 48 | 0.0989 |
+| Model | Updates | Base cost ↓ | Crossings ↓ | Close pairs ↓ |
+| --- | --- | --- | --- | --- |
+| Control | 17,000 | 0.578 | 42 | 16 |
+| Control | 41,000 | 0.499 | 30 | 5 |
+| Control | 42,000 | 0.551 | 50 | 10 |
+| Spacing | 17,000 | 0.551 | 40 | 22 |
+| Spacing | 41,000 | 0.569 | 42 | 9 |
+| Spacing | 42,000 | 0.586 | 50 | 16 |
 
-The geometry cost combines several design penalties, so its absolute value has no universal meaning. Crossings are summed over the 14 sampled drawings and need visual interpretation, especially where real tracks cross without a transfer. The human denoising error measures reconstruction under fixed corruptions on a separate human-layout validation set. It stays almost unchanged here. None of these measures alone tells us whether a map is ready to use.
+The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the main figures and gallery use the saved 41,000-update control rather than the latest weights. Selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities.
+
+The control saved 42,853 updates and the spacing run saved 42,032. Both stopped cleanly before their six-hour allocations ended, but their continuation jobs were held by a cluster environment-loading error. These are the results available for this release, not completed 50,000-update runs. The earlier geometry-only experiment stopped at 34,273 updates and remains a historical comparison.
+
+The geometry cost combines several design penalties, so its absolute value has no universal meaning. Crossings are summed over the 14 sampled drawings and include tracks that already cross in the input. Close-pair counts identify stations that fall below the audit’s separation threshold. Lower scores help compare matched outputs, but do not by themselves establish that a map is ready to use.
 
 ### Architecture
 
@@ -83,9 +92,9 @@ Human examples teach a design prior. Geographic-network rollouts supply design l
 
 On the human side, the model learns to recover a reviewed layout from noise, with additional supervision for turns and corner choices. It still learns coordinates. The distinction from pure imitation is that coordinate recovery is one source of supervision, while generated whole-network layouts must also satisfy geometric objectives. For historical drawings without a verified geographic match, I use synthetic deformations as conditioning and keep them explicitly unpaired.
 
-On the geographic side, the model samples a layout and passes it through the structured decoder. The loss penalizes unnecessary turns and reversals, detours, poor station spacing, station-to-path collisions and inadequate separation. It also discourages excessive distortion and collapsed loops. Costs are measured on the rendered paths, including corners between stations, rather than only on the straight chord joining two stations. A fixed output scale prevents unlimited expansion from becoming a solution.
+On the geographic side, the model samples a layout and passes it through the structured decoder. The loss penalizes unnecessary turns and reversals, detours, poor station spacing, station-to-path collisions and inadequate separation. It also discourages excessive distortion and collapsed loops. Path-clearance, drawn-turn and spacing terms inspect the rendered paths, including corners between stations. Some inherited collision terms still use station-to-station chords. That mismatch became an important limitation in the later analysis. A fixed output scale prevents unlimited expansion from becoming a solution.
 
-The geometric objective ramps up over the first 5,000 updates. Human examples continue throughout the planned 50,000-update run. Training uses AdamW, a learning rate of 0.0001, gradient clipping and an exponential moving average of the weights. To keep the full-network objective tractable, gradients pass through the final four steps of the 24-step rollout. There is no adversarial discriminator or reinforcement-learning loop in this version.
+The geometric objective ramps up over the first 5,000 updates. Human examples remain active throughout training. Training uses AdamW, a learning rate of 0.0001, gradient clipping and an exponential moving average of the weights. To keep the full-network objective tractable, gradients pass through the final four steps of the 24-step rollout. There is no adversarial discriminator or reinforcement-learning loop in this version.
 
 ### Later runs and the spacing problem
 
@@ -93,14 +102,14 @@ The first structured run stopped during its 4,000-update evaluation. A very shor
 
 The new spacing objective measures distance along each drawn path, including its bends. It discourages gaps shorter than 0.65 or longer than 1.6 times the network median and gives each corridor a length budget based on its number of station intervals. Those are soft penalties, not a guarantee of equal spacing.
 
-At a matched 17,000 updates, the spacing model has a base geometry cost of 0.551 and 40 measured crossings, compared with 0.578 and 42 for the repaired control. But the spacing model has 22 overly close station pairs versus 16 for the control, and two loop-area warnings versus none. About 9.8% of its station intervals exceed the upper spacing threshold, compared with 8.4% before training. These measurements do not yet establish that the added objective solves the long-gap problem. They cover the same seven development networks and two seeds; the base cost excludes the newly added spacing penalties.
+The added objective does not establish a consistent improvement over the control. At 41,000 updates, spacing has 42 measured crossings and 9 close station pairs, compared with 30 and 5 for the control. At 42,000 updates both have 50 crossings, while spacing has 16 close pairs against the control’s 10. The table above compares their common base cost, excluding the extra spacing penalties.
 
-I also froze the latest available checkpoint at 18,000 updates and generated Boston, Beijing, Wuxi, Macau and Xi’an with one fixed seed. None of these networks is used for training, and generating the figures does not update the weights. They have been inspected during earlier development, so I do not treat them as an untouched final test.
+I also froze the latest available checkpoint at 42,032 updates and generated Boston, Beijing, Wuxi, Macau and Xi’an with one fixed seed. None of these networks is used for training, and generating the figures does not update the weights. They have been inspected during earlier development, so I do not treat them as an untouched final test.
 
-![Wuxi geographic input and spacing-model output at 18,000 updates](assets/reserved-wuxi.svg)
-Wuxi at 18,000 updates. The northern red branch is straighter, but its long tail remains. The sample also introduces one crossing. All 89 input stations and 92 connections are retained.
+![Wuxi geographic input and spacing-model output at 42,032 updates](assets/reserved-wuxi.svg)
+Wuxi at 42,032 updates. All 89 input stations and 92 connections are retained, with no measured crossings. Spacing is still imperfect—the longest station interval is about 2.17 times the network median, and one station pair falls below the separation threshold.
 
-The full five-city outputs are available for [Beijing](assets/reserved-beijing.svg), [Boston](assets/reserved-boston.svg), [Wuxi](assets/reserved-wuxi.svg), [Macau](assets/reserved-macau.svg) and [Xi’an](assets/reserved-xian.svg). Every input station and connection survives. The larger networks still show close stations, crossings or distorted loops. These figures are a record of what the model currently does, not finished passenger maps.
+The full five-city outputs are available for [Beijing](assets/reserved-beijing.svg), [Boston](assets/reserved-boston.svg), [Wuxi](assets/reserved-wuxi.svg), [Macau](assets/reserved-macau.svg) and [Xi’an](assets/reserved-xian.svg). Every input station and connection survives. In this spacing snapshot, Beijing has 14 measured crossing pairs and Boston has 2; Wuxi, Macau and Xi’an have none. Close station pairs and uneven intervals remain. The spacing checkpoint is the latest available one, not a development-selected winner. These figures are a record of what the model currently does, not finished passenger maps.
 
 ### What the earlier attempts taught me
 
@@ -135,13 +144,15 @@ Sampling balances city groups within the whole-map and local-example categories,
 
 ## What I would do next
 
-The current direction gives each part of the system a specific job. Human drawings supply examples of useful design choices. Geometric costs express what should remain desirable across cities. The structured decoder makes some constraints unavoidable. The early results suggest this combination is worth pursuing, but the later regressions and spacing results show that it is not yet a settled training recipe.
+The current direction gives each part of the system a specific job. Human drawings supply examples of useful design choices. Geometric costs express what should remain desirable across cities. The structured decoder makes some constraints unavoidable. The selected control improves on the earlier development results, but the checkpoint-to-checkpoint swings and spacing results show that the training recipe is not yet stable.
+
+The first change should be to align training costs with the final drawing. In Paris, a lower loss coincided with more crossings. I also found that hard turn-anchor selection blocks geometry feedback about whether adding an anchor helps. Corner choices can switch abruptly as their scores cross a threshold. These observations point to inconsistent geometric supervision and unstable routing choices; they do not establish that ordinary overfitting is the sole cause. Those fixes are not part of the checkpoints shown here.
 
 The next evaluation should separate these contributions under matched conditions. I want to compare the untrained decoder, human supervision alone, geometry alone and their combination, using the same networks and sampling settings. The key question is whether training improves organization beyond what the decoder already does, and whether that improvement survives on new networks.
 
 Rounded corners can return after the route structure is stable. I would add them as a finishing operation, joining each arc tangentially to its neighboring straight sections, rather than asking curves to fix a poor arrangement. Label placement, the ordering of parallel route strokes and difficult transfer hubs also need attention before these drawings become usable passenger maps.
 
-For the final project page, I would also like a world map with a pin for every training and evaluation city. It would make the geographic coverage visible, including the places the model has not learned from. A convincing subway-map designer should be judged by that breadth and by the clarity of its unfamiliar maps, not only by its best-looking example.
+The [gallery’s coverage map](gallery/) makes the available geographic inputs visible. Each located network opens its generated drawing, with its relationship to training attached. A convincing subway-map designer should be judged by that breadth and by the clarity of unfamiliar maps, not only by its best-looking example.
 
 The [GitHub repository](https://github.com/flbjcy/subway-map-designer) contains the model code, experiment configurations and [dataset catalog](https://github.com/flbjcy/subway-map-designer/blob/main/data/README.md), including source links and the open-data subset.
 
@@ -155,5 +166,5 @@ The [GitHub repository](https://github.com/flbjcy/subway-map-designer) contains 
 - Karlsruhe Institute of Technology. [Schematic metro maps and graph drawing](https://i11www.iti.kit.edu/en/projects/geovis/metro).
 - Data sources and collections include [Amap Subway](https://map.amap.com/subway/index.html), [Baidu Maps](https://map.baidu.com/), [aMetro](https://github.com/RomanGolovanov/ametro), [pMetro](https://github.com/pmetro/pmetro.github.io) and [OpenMetroMaps](https://github.com/OpenMetroMaps/OpenMetroMaps). Boston, London, New York and Nanjing figures use Organic Maps/OpenStreetMap source networks. Hong Kong and Shenzhen use Amap snapshots. Geographic data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under ODbL. These are project data snapshots, not statements of current service coverage.
 
-<!-- Published November 29, 2026. Figures include the spacing model at 18,000 updates; no run is presented as a completed 50,000-update experiment. -->
+<!-- Updated November 30, 2026. Figures include the spacing model at 42,032 updates; no run is presented as a completed 50,000-update experiment. -->
 

@@ -3,8 +3,8 @@ const gallery = JSON.parse(document.getElementById('gallery-data').textContent);
 document.querySelectorAll('[data-city]').forEach(button => button.addEventListener('click', () => {
   const city=button.dataset.city, info=gallery[city];
   const image=document.getElementById('gallery-image');
-  image.src=`assets/${city}.svg`;
-  document.getElementById('gallery-mobile').srcset=`assets/${city}-mobile.svg`;
+  image.src=`assets/${city}.svg?v=${info.step.replaceAll(',','')}`;
+  document.getElementById('gallery-mobile').srcset=`assets/${city}-mobile.svg?v=${info.step.replaceAll(',','')}`;
   image.alt=`${info.name} geographic network and structured model output at ${info.step} updates`;
   document.getElementById('gallery-link').href=image.src;
   document.getElementById('gallery-caption').textContent=info.caption;

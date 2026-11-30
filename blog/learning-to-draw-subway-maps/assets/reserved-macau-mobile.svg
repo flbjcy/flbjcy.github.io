@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1120" role="img" aria-labelledby="title"><title id="title">Geographic input and Spacing model · 18,000 updates. Same scale and orientation.</title><rect width="500" height="1120" fill="#fffbec"/><path d="M24 556H476" stroke="#e3d9a8"/><g font-family="Arial,sans-serif" font-size="15" fill="#6f6a52"><text x="25" y="28">Geographic input</text><text x="25" y="590">Spacing model · 18,000 updates</text></g><polyline points="303.160,418.102 202.000,415.262" fill="none" stroke="#E3002A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1120" role="img" aria-labelledby="title"><title id="title">Geographic input and Spacing model · 42,032 updates. Same scale and orientation.</title><rect width="500" height="1120" fill="#fffbec"/><path d="M24 556H476" stroke="#e3d9a8"/><g font-family="Arial,sans-serif" font-size="15" fill="#6f6a52"><text x="25" y="28">Geographic input</text><text x="25" y="590">Spacing model · 42,032 updates</text></g><polyline points="303.160,418.102 202.000,415.262" fill="none" stroke="#E3002A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="327.740,424.363 316.377,479.755" fill="none" stroke="#786DAF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="402.001,239.753 407.508,267.304" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="407.508,267.304 379.102,315.450" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -26,32 +26,32 @@
 <circle cx="247.333" cy="305.478" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240300</title></circle>
 <circle cx="214.985" cy="284.464" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240301</title></circle>
 <circle cx="173.478" cy="279.145" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240306</title></circle>
-<circle cx="92.550" cy="84.245" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09209195</title></circle><g transform="translate(0 562)"><polyline points="278.882,380.213 182.954,380.213 179.347,383.820" fill="none" stroke="#E3002A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="311.562,391.392 311.562,476.048 307.855,479.755" fill="none" stroke="#786DAF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="402.241,196.897 402.241,218.198 390.880,229.559" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="390.880,229.559 390.880,278.745" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="390.880,278.745 390.880,313.761 381.373,323.268" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="381.373,323.268 346.847,357.794" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="311.562,391.392 313.249,391.392 346.847,357.794" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="278.882,380.213 300.384,380.213 311.562,391.392" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="278.882,380.213 246.837,348.168" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="246.837,348.168 220.704,322.035" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="220.704,322.035 194.466,295.797" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="194.466,295.797 168.066,269.397" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="168.066,269.397 158.869,260.200 158.869,233.784" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="158.869,233.784 97.759,172.674 97.759,84.245" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="278.882" cy="380.213" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09216434</title></circle>
-<circle cx="179.347" cy="383.820" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09314189</title></circle>
-<circle cx="311.562" cy="391.392" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09314190</title></circle>
-<circle cx="307.855" cy="479.755" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09255206</title></circle>
-<circle cx="402.241" cy="196.897" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197804</title></circle>
-<circle cx="390.880" cy="229.559" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240305</title></circle>
-<circle cx="390.880" cy="278.745" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240307</title></circle>
-<circle cx="381.373" cy="323.268" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197803</title></circle>
-<circle cx="346.847" cy="357.794" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240299</title></circle>
-<circle cx="246.837" cy="348.168" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197805</title></circle>
-<circle cx="220.704" cy="322.035" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240309</title></circle>
-<circle cx="194.466" cy="295.797" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240300</title></circle>
-<circle cx="168.066" cy="269.397" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240301</title></circle>
-<circle cx="158.869" cy="233.784" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240306</title></circle>
-<circle cx="97.759" cy="84.245" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09209195</title></circle></g></svg>
+<circle cx="92.550" cy="84.245" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09209195</title></circle><g transform="translate(0 562)"><polyline points="261.128,365.971 256.950,361.793 183.932,361.793" fill="none" stroke="#E3002A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="306.506,383.993 306.506,463.302 290.053,479.755" fill="none" stroke="#786DAF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="390.382,189.477 359.927,219.933" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="359.927,219.933 330.541,249.318" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.541,249.318 326.862,252.997 326.862,289.502" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="326.862,289.502 326.862,332.635" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="306.506,383.993 306.506,352.991 326.862,332.635" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="261.128,365.971 279.150,383.993 306.506,383.993" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="261.128,365.971 261.128,316.821" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="261.128,316.821 261.128,305.238 240.952,285.062" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.952,285.062 212.688,256.798" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212.688,256.798 184.619,228.729" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="184.619,228.729 155.078,199.188" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="155.078,199.188 155.078,129.705 109.618,84.245" fill="none" stroke="#008187" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="261.128" cy="365.971" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09216434</title></circle>
+<circle cx="183.932" cy="361.793" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09314189</title></circle>
+<circle cx="306.506" cy="383.993" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09314190</title></circle>
+<circle cx="290.053" cy="479.755" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09255206</title></circle>
+<circle cx="390.382" cy="189.477" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197804</title></circle>
+<circle cx="359.927" cy="219.933" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240305</title></circle>
+<circle cx="330.541" cy="249.318" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240307</title></circle>
+<circle cx="326.862" cy="289.502" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197803</title></circle>
+<circle cx="326.862" cy="332.635" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240299</title></circle>
+<circle cx="261.128" cy="316.821" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09197805</title></circle>
+<circle cx="240.952" cy="285.062" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240309</title></circle>
+<circle cx="212.688" cy="256.798" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240300</title></circle>
+<circle cx="184.619" cy="228.729" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240301</title></circle>
+<circle cx="155.078" cy="199.188" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11240306</title></circle>
+<circle cx="109.618" cy="84.245" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09209195</title></circle></g></svg>
