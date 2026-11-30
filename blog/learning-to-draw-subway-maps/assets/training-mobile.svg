@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 825" role="img" aria-labelledby="title"><title id="title">Training flow. Human examples teach a drawing prior; geographic networks supply design losses. Both losses update the same neural networks.</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#6e7d7e" stroke-width="1.3"/></marker></defs><rect width="600" height="825" fill="#fffbec"/><style>text{fill:#2c2a1e;font-family:Arial,sans-serif}.name{font-family:Georgia,serif;font-size:27px}.detail{font-size:20px;fill:#62665e}.note{font-size:18px;fill:#62665e}</style>
+<rect x="18" y="50" width="270" height="120" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="153.0" y="84" text-anchor="middle" class="name">Human maps</text>
+<text x="153.0" y="115" text-anchor="middle" class="detail">Reviewed whole networks</text>
+<text x="153.0" y="141" text-anchor="middle" class="detail">and local route sections</text>
+<rect x="18" y="215" width="270" height="120" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="153.0" y="249" text-anchor="middle" class="name">Add noise</text>
+<text x="153.0" y="280" text-anchor="middle" class="detail">Vary the input geometry</text>
+<text x="153.0" y="306" text-anchor="middle" class="detail">and corrupt the layout</text>
+<rect x="18" y="380" width="270" height="120" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="153.0" y="414" text-anchor="middle" class="name">Recover the layout</text>
+<text x="153.0" y="445" text-anchor="middle" class="detail">Learn positions, turns</text>
+<text x="153.0" y="471" text-anchor="middle" class="detail">and corner choices</text>
+<path d="M153.0 170V212" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M153.0 335V377" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M153.0 500V540H300.0V577" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="312" y="50" width="270" height="120" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="447.0" y="84" text-anchor="middle" class="name">Geographic input</text>
+<text x="447.0" y="115" text-anchor="middle" class="detail">Station locations</text>
+<text x="447.0" y="141" text-anchor="middle" class="detail">and network connections</text>
+<rect x="312" y="215" width="270" height="120" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="447.0" y="249" text-anchor="middle" class="name">Generate a map</text>
+<text x="447.0" y="280" text-anchor="middle" class="detail">Diffusion and the</text>
+<text x="447.0" y="306" text-anchor="middle" class="detail">structured decoder</text>
+<rect x="312" y="380" width="270" height="120" rx="10" fill="#f5ebce" stroke="#b29a57" stroke-width="1.5"/>
+<text x="447.0" y="414" text-anchor="middle" class="name">Measure the drawing</text>
+<text x="447.0" y="445" text-anchor="middle" class="detail">Bends, spacing, crowding</text>
+<text x="447.0" y="471" text-anchor="middle" class="detail">crossings and loop shape</text>
+<path d="M447.0 170V212" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M447.0 335V377" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M447.0 500V540H300.0V577" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="95.0" y="580" width="410" height="75" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="300.0" y="614" text-anchor="middle" class="name">Combine both losses</text>
+<path d="M300.0 655V697" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="95.0" y="700" width="410" height="95" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="300.0" y="734" text-anchor="middle" class="name">Update the networks</text>
+<text x="300.0" y="765" text-anchor="middle" class="detail">Both branches contribute every update</text>
+</svg>

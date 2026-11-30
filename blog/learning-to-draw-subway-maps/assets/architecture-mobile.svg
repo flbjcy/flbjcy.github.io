@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1270" role="img" aria-labelledby="title"><title id="title">Model architecture. The input network conditions diffusion and is also used by the drawing heads and structured decoder.</title><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#6e7d7e" stroke-width="1.3"/></marker></defs><rect width="600" height="1270" fill="#fffbec"/><style>text{fill:#2c2a1e;font-family:Arial,sans-serif}.name{font-family:Georgia,serif;font-size:27px}.detail{font-size:20px;fill:#62665e}.note{font-size:18px;fill:#62665e}</style>
+<path d="M510 97H576V667H512" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M576 667V985H512" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 160V187" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 285V332" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 455V497" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 575V617" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 715V757" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 880V922" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M332.5 1045V1087" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="155" y="50" width="355" height="110" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="332.5" y="84" text-anchor="middle" class="name">Input network</text>
+<text x="332.5" y="115" text-anchor="middle" class="detail">Stations, connections, routes</text>
+<text x="332.5" y="141" text-anchor="middle" class="detail">and geographic coordinates</text>
+<rect x="155" y="190" width="355" height="95" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="332.5" y="224" text-anchor="middle" class="name">Graph Transformer</text>
+<text x="332.5" y="255" text-anchor="middle" class="detail">4 encoder blocks</text>
+<rect x="155" y="335" width="355" height="120" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="332.5" y="369" text-anchor="middle" class="name">Conditional diffusion</text>
+<text x="332.5" y="400" text-anchor="middle" class="detail">8 denoising blocks</text>
+<text x="332.5" y="426" text-anchor="middle" class="detail">reused for 24 sampling steps</text>
+<rect x="155" y="500" width="355" height="75" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="332.5" y="534" text-anchor="middle" class="name">Proposed positions</text>
+<rect x="155" y="620" width="355" height="95" rx="10" fill="#e8eff4" stroke="#728fa4" stroke-width="1.5"/>
+<text x="332.5" y="654" text-anchor="middle" class="name">Drawing heads</text>
+<text x="332.5" y="685" text-anchor="middle" class="detail">4 graph Transformer blocks</text>
+<rect x="155" y="760" width="355" height="120" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="332.5" y="794" text-anchor="middle" class="name">Drawing decisions</text>
+<text x="332.5" y="825" text-anchor="middle" class="detail">Position adjustments and turns</text>
+<text x="332.5" y="851" text-anchor="middle" class="detail">Corner choices and station gaps</text>
+<rect x="155" y="925" width="355" height="120" rx="10" fill="#f5ebce" stroke="#b29a57" stroke-width="1.5"/>
+<text x="332.5" y="959" text-anchor="middle" class="name">Structured decoder</text>
+<text x="332.5" y="990" text-anchor="middle" class="detail">Shared tracks and junctions</text>
+<text x="332.5" y="1016" text-anchor="middle" class="detail">Straight paths, ordered stations</text>
+<rect x="155" y="1090" width="355" height="110" rx="10" fill="#e8eee5" stroke="#85977a" stroke-width="1.5"/>
+<text x="332.5" y="1124" text-anchor="middle" class="name">Output map</text>
+<text x="332.5" y="1155" text-anchor="middle" class="detail">Original stations and connections</text>
+<text x="332.5" y="1181" text-anchor="middle" class="detail">New coordinates and route paths</text>
+<rect x="12" y="350" width="120" height="80" rx="10" fill="#fffbec" stroke="#c8c1a3" stroke-width="1.5"/>
+<text x="72.0" y="384" text-anchor="middle" class="name">Noise</text>
+<path d="M132 390H152" fill="none" stroke="#6e7d7e" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="74" y="462" text-anchor="middle" class="note">Random</text>
+<text x="74" y="488" text-anchor="middle" class="note">starting</text>
+<text x="74" y="514" text-anchor="middle" class="note">positions</text>
+<text x="300.0" y="1230" text-anchor="middle" class="note">Blue · learned networks     Ochre · drawing rules</text>
+</svg>
