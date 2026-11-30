@@ -1,15 +1,11 @@
 /* Only the explanatory diagram animates. Model figures are frozen outputs. */
-const gallery = {
-  barcelona: {name:'Barcelona', caption:'Barcelona at 1,000 updates. Straighter sections coexist with a crowded center. In this selected sample, measured path crossings fall from 15 for the untrained decoder to 7. Seven crossings still need inspection.'},
-  sanfrancisco: {name:'BART', caption:'BART at 1,000 updates. The drawing has allowed directions, but its geometry cost rises from 0.450 for the untrained decoder to 0.512. Straight segments alone do not establish a better layout.'},
-  vienna: {name:'Vienna', caption:'Vienna at 1,000 updates, also shown in the opening figure. The selected sample has zero measured path crossings before and after training; its geometry cost falls from 0.537 to 0.386.'}
-};
+const gallery = JSON.parse(document.getElementById('gallery-data').textContent);
 document.querySelectorAll('[data-city]').forEach(button => button.addEventListener('click', () => {
   const city=button.dataset.city, info=gallery[city];
   const image=document.getElementById('gallery-image');
   image.src=`assets/${city}.svg`;
   document.getElementById('gallery-mobile').srcset=`assets/${city}-mobile.svg`;
-  image.alt=`${info.name} geographic network and structured model output at 1,000 updates`;
+  image.alt=`${info.name} geographic network and structured model output at ${info.step} updates`;
   document.getElementById('gallery-link').href=image.src;
   document.getElementById('gallery-caption').textContent=info.caption;
   document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
