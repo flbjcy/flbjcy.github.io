@@ -55,3 +55,7 @@
 .model-output{border-top:3px solid var(--model-accent)}
 .model-handoff{padding-top:17px;padding-bottom:17px}
 @media(max-width:700px){.model-learned,.model-finish{grid-template-columns:1fr;gap:32px}.model-stage{min-height:0}.model-stage+.model-stage{border-top:3px solid var(--model-accent)}.model-stage:not(:last-child):after,.model-decoder:after{top:auto;bottom:-28px;right:calc(50% - 7px)}.model-feed span:first-child{margin-left:0}.model-feed:before{left:50%}.model-feed:after{left:calc(50% - 7px)}.model-output{border-top:3px solid var(--model-accent)}.gallery-tabs{gap:20px;flex-wrap:wrap}}
+/* Reserve the responsive map height before lazy-loaded figures arrive. */
+.hero picture,.wide>a>picture{display:block;aspect-ratio:1000/558}
+.hero picture img,.wide>a>picture img{width:100%;height:100%;object-fit:contain}
+@media(max-width:600px){.hero picture,.wide>a>picture{aspect-ratio:500/1120}}
