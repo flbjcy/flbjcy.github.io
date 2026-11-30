@@ -10,51 +10,16 @@
 
 @media(min-width:900px){.masthead h1{font-size:clamp(44px,5.2vw,78px);white-space:nowrap}}
 
-/* The model diagram is native page content, sharing its type and paper. */
-.model-flow{--model-accent:#365c55;--model-soft:rgba(54,92,85,.045);margin:22px 0 38px;border-top:1px solid var(--ink);padding-top:18px}
-.model-flow-header{display:flex;justify-content:space-between;gap:20px;margin-bottom:26px;font:14px/1.4 var(--sans);color:var(--muted)}
-.model-flow-header span:first-child{color:var(--ink)}
-.model-flow h4{font:500 29px/1.12 var(--display);letter-spacing:-.015em;margin:10px 0 16px}
-.model-flow p{font:19px/1.45 var(--serif);margin:0 0 18px}
-.model-kind{display:block;font:12px/1.5 var(--sans);letter-spacing:.045em;color:var(--model-accent)}
-.model-input{display:grid;grid-template-columns:1fr 2fr;gap:30px;padding:22px 26px;border:1px solid var(--line)}
-.model-input h4{margin-bottom:0}.model-input p{margin:0;align-self:center}
-.model-feed{display:flex;justify-content:space-between;position:relative;padding:15px 26px 18px;font:12px/1.4 var(--sans);color:var(--muted)}
-.model-feed:before{content:'';position:absolute;left:42px;top:0;height:100%;border-left:1px solid var(--line)}
-.model-feed span{position:relative;background:var(--bg);padding:0 6px}
-.model-learned{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--model-accent);border-bottom:1px solid var(--line);background:var(--model-soft)}
-.model-stage{position:relative;padding:24px 26px 22px;display:flex;flex-direction:column}
-.model-stage+.model-stage{border-left:1px solid rgba(54,92,85,.2)}
-.model-stage:not(:last-child):after{content:'→';position:absolute;right:-12px;top:58px;background:var(--bg);padding:0 3px;color:var(--model-accent);z-index:1;font:22px/1 var(--sans)}
-.model-value{margin-top:auto;padding-top:13px;border-top:1px solid rgba(54,92,85,.17);font:13px/1.5 var(--sans);color:var(--model-accent)}
-.model-value span{display:block;font-size:12px;color:var(--muted);margin-top:3px}
-.model-handoff{padding:17px 26px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;font:13px/1.4 var(--sans);color:var(--muted)}
-.model-handoff span:last-child{font-size:23px;color:var(--model-accent)}
-.model-finish{display:grid;grid-template-columns:2fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.model-decoder,.model-output{padding:24px 26px}.model-decoder{position:relative}.model-decoder:after{content:'→';position:absolute;right:-12px;top:62px;background:var(--bg);padding:0 3px;font:22px/1 var(--sans);color:var(--model-accent)}
-.model-output{border-left:1px solid var(--line)}.model-output small{display:block;font:13px/1.5 var(--sans);color:var(--muted)}
-.model-decoder .model-kind{color:#806339}.model-decoder ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;margin:0;font:13px/1.5 var(--sans);color:var(--muted)}.model-decoder li{margin:0}.model-decoder li:before{content:'·';margin-right:8px}
-.model-flow figcaption{margin-top:19px}
-@media(max-width:700px){.model-flow-header{flex-wrap:wrap;gap:5px;margin-bottom:18px}.model-input,.model-learned,.model-finish{grid-template-columns:1fr}.model-input{gap:16px}.model-input,.model-stage,.model-decoder,.model-output{padding:21px}.model-feed{padding-left:14px;padding-right:14px}.model-feed span:last-child{max-width:160px;text-align:right}.model-stage+.model-stage,.model-output{border-left:0;border-top:1px solid var(--line)}.model-stage:not(:last-child):after,.model-decoder:after{content:'↓';top:auto;right:28px;bottom:-12px}.model-handoff{padding-left:0;padding-right:0;text-align:center}.model-stage h4{font-size:29px}.model-stage p{max-width:34em}.model-value span{display:inline;margin-left:12px}.model-decoder ul{display:block}.model-decoder li{margin-bottom:5px}}
+/* Layout and arrow routing are generated from architecture.mmd by Mermaid. */
+.model-diagram{border-top:1px solid var(--line);padding-top:18px;margin:22px 0 38px}
+.model-diagram-heading{display:flex;justify-content:space-between;gap:16px;font:14px/1.5 var(--sans);color:var(--muted);margin-bottom:22px}
+.model-diagram-canvas{overflow-x:auto;overscroll-behavior-x:contain;padding:12px 4px;scrollbar-width:thin;scrollbar-color:#aaa589 transparent}
+.model-diagram-canvas>svg{display:block;width:100%;height:auto;max-width:none!important;min-width:740px;margin:0 auto}
+.model-diagram-canvas:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.model-diagram figcaption{margin-top:20px}.model-diagram figcaption a{white-space:nowrap}
 .project-links{display:flex;justify-content:center;gap:25px;margin:23px 0 0;font:14px/1.5 var(--sans)}
 .project-links a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px}
-/* Separate boxes and connectors keep the pipeline legible as a flowchart. */
-.model-learned{gap:34px;border:0;background:none}
-.model-stage{border:1px solid #a9b7a2;border-top:3px solid var(--model-accent);background:rgba(54,92,85,.035);padding:23px;min-height:260px}
-.model-stage+.model-stage{border-left:1px solid #a9b7a2}
-.model-stage:not(:last-child):after{right:-29px;top:115px;background:none;padding:0}
-.model-input{border-color:#c6bfa1;background:rgba(255,255,255,.12)}
-.model-feed{min-height:62px;padding-top:21px;padding-bottom:21px}
-.model-feed:before{left:15%;border-color:#8a967c}
-.model-feed:after{content:'↓';position:absolute;left:calc(15% - 7px);bottom:-5px;font:20px/1 var(--sans);color:var(--model-accent);background:var(--bg)}
-.model-feed span:first-child{margin-left:15%}
-.model-finish{grid-template-columns:2fr 1fr;gap:34px;border:0}
-.model-decoder,.model-output{border:1px solid #c6bfa1;padding:23px}
-.model-decoder{border-top:3px solid #8b734c;background:rgba(139,115,76,.035)}
-.model-decoder:after{right:-29px;top:84px;background:none;padding:0}
-.model-output{border-top:3px solid var(--model-accent)}
-.model-handoff{padding-top:17px;padding-bottom:17px}
-@media(max-width:700px){.model-learned,.model-finish{grid-template-columns:1fr;gap:32px}.model-stage{min-height:0}.model-stage+.model-stage{border-top:3px solid var(--model-accent)}.model-stage:not(:last-child):after,.model-decoder:after{top:auto;bottom:-28px;right:calc(50% - 7px)}.model-feed span:first-child{margin-left:0}.model-feed:before{left:50%}.model-feed:after{left:calc(50% - 7px)}.model-output{border-top:3px solid var(--model-accent)}.gallery-tabs{gap:20px;flex-wrap:wrap}}
+@media(max-width:700px){.model-diagram-heading{flex-wrap:wrap;gap:5px}.gallery-tabs{gap:20px;flex-wrap:wrap}}
 /* Reserve the responsive map height before lazy-loaded figures arrive. */
 .hero picture,.wide>a>picture{display:block;aspect-ratio:1000/558}
 .hero picture img,.wide>a>picture img{width:100%;height:100%;object-fit:contain}
