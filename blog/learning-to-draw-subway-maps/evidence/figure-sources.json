@@ -1,0 +1,41 @@
+{
+  "files": {
+    "subway-designer/cluster/five-city-comparison-20261129/control/boston.json": "248bc249f4cdbdcf12c40eabc67d7aa1f6c8cd0c6bcba784520ffbfb3478d88b",
+    "subway-blog-draft/evidence/new-cities/control/london.json": "f4342c245db317a5b5d37b3ac3e087f5aad365ed8263042ef920b5513e2fe846",
+    "subway-blog-draft/evidence/new-cities/control/hong-kong.json": "659fb7eed4e15e897364a36869e673d512ad94a9136d1df6f02ad838222a88cd",
+    "subway-blog-draft/evidence/new-cities/control/new-york.json": "63b8347e934f9e458e67446a75920cc9c804477ba2a7629510759986872dc0b9",
+    "subway-blog-draft/evidence/new-cities/control/nanjing.json": "4e858fe2a0b65a8d412bfe24bbf8a617c3a40c75ba7a1a2f6d91fefe8e1abeb4",
+    "subway-blog-draft/evidence/new-cities/initial/boston.json": "69f27824a1acdfc75c862f20e280ccee720ba8ae47ec52a7057d59d9c22fa956",
+    "subway-blog-draft/evidence/new-cities/rounded/boston.json": "f6b2665091b4dce4ef3f329decacf41006767f5004b203a48005364d6b8d935e",
+    "subway-designer/cluster/five-city-comparison-20261129/geometry/boston.json": "900b3524b4f77a30c697ccba744f6772e1b210bd9feaf03adc2f0ca378e6d34c",
+    "subway-designer/cluster/run-3270650/reserved-evaluation/step-18000/beijing.json": "64c0f785d013954cdd8efdb41ef57d2c409737cc79f27dec848381c526382559",
+    "subway-designer/cluster/run-3270650/reserved-evaluation/step-18000/boston.json": "c10cfcdd91017a3646b6529131a7db6a88b4d0c46b0dfff4d6b5ff6ccd327ed9",
+    "subway-designer/cluster/run-3270650/reserved-evaluation/step-18000/wuxi.json": "a8ab5c3f0251746ba4d46e3542efebd08e8e702e4e5d31767ed0b17512d112f3",
+    "subway-designer/cluster/run-3270650/reserved-evaluation/step-18000/macau.json": "035625756be1e3bca5eeb69c882a83191d4b25f99a2ebfa17cb0f1bee94c4606",
+    "subway-designer/cluster/run-3270650/reserved-evaluation/step-18000/xian.json": "31f5f8ca0ba8cec5ed818284d827dc276155a1e881de038a9d33d79a5d56ed18",
+    "subway-designer/data/amap/shenzhen.json": "d1e2696efcc0ad127a7fc1c8eb422a1ed190f1d60a05e723882489a17bca858d",
+    "subway-designer/cluster/run-3251184/results/validation-gallery/shenzhen.json": "ad4f77e4dd82505b5196e07b7d73fe79631504f5658c6f2470b7c4288bcc47e4"
+  },
+  "metrics": [
+    {
+      "updates": 0,
+      "mean_cost": 0.560935520700046,
+      "crossings": 46,
+      "human_prior_mse": 0.0994913197743396
+    },
+    {
+      "updates": 1000,
+      "mean_cost": 0.5229301452636719,
+      "crossings": 32,
+      "human_prior_mse": 0.09907033420340332
+    },
+    {
+      "updates": 2000,
+      "mean_cost": 0.5829424921955381,
+      "crossings": 48,
+      "human_prior_mse": 0.09892514365276805
+    }
+  ],
+  "rendering": "Isotropic, shared viewport within each pair. Actual saved path vertices. No smoothing or manual coordinate edits. Selected outputs use seed 4421.",
+  "frozen_on": "2026-11-29"
+}

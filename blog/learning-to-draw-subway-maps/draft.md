@@ -98,9 +98,9 @@ At a matched 17,000 updates, the spacing model has a base geometry cost of 0.551
 I also froze the latest available checkpoint at 18,000 updates and generated Boston, Beijing, Wuxi, Macau and Xi’an with one fixed seed. None of these networks is used for training, and generating the figures does not update the weights. They have been inspected during earlier development, so I do not treat them as an untouched final test.
 
 ![Wuxi geographic input and spacing-model output at 18,000 updates](assets/reserved-wuxi.svg)
-Wuxi at 18,000 updates. The northern red branch is straighter, but its long tail remains. The sample also introduces one crossing. All 89 source stations and 92 connections are retained.
+Wuxi at 18,000 updates. The northern red branch is straighter, but its long tail remains. The sample also introduces one crossing. All 89 input stations and 92 connections are retained.
 
-The full five-city outputs are available for [Beijing](assets/reserved-beijing.svg), [Boston](assets/reserved-boston.svg), [Wuxi](assets/reserved-wuxi.svg), [Macau](assets/reserved-macau.svg) and [Xi’an](assets/reserved-xian.svg). Every source station and connection survives. The larger networks still show close stations, crossings or distorted loops. These figures are a record of what the model currently does, not finished passenger maps.
+The full five-city outputs are available for [Beijing](assets/reserved-beijing.svg), [Boston](assets/reserved-boston.svg), [Wuxi](assets/reserved-wuxi.svg), [Macau](assets/reserved-macau.svg) and [Xi’an](assets/reserved-xian.svg). Every input station and connection survives. The larger networks still show close stations, crossings or distorted loops. These figures are a record of what the model currently does, not finished passenger maps.
 
 ### What the earlier attempts taught me
 
