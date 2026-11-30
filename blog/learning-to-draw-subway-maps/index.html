@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=cc486d9589fc">
+  <link rel="stylesheet" href="assets/style.css?v=16aec397c732">
   <script src="assets/article.js?v=4dfad11766bc" defer></script>
 </head>
 <body>
@@ -25,11 +25,12 @@
   </header>
   <figure class="hero">
     <a href="assets/boston.svg?v=78762865cdb6" target="_blank" rel="noopener"><picture><source media="(max-width: 600px)" srcset="assets/boston-mobile.svg?v=f12fb9ca420d"><img src="assets/boston.svg?v=78762865cdb6" width="1000" height="558" alt="Boston geographic subway network and the spacing-model output"></picture></a>
-    <figcaption><span class="figure-label">Boston, redrawn.</span> Geographic input and the spacing model at 42,032 updates. Every input station and connection is retained. Boston is excluded from training; this is the latest saved spacing checkpoint, shown with one fixed sampling seed.</figcaption>
+    <figcaption><span class="figure-label">Boston.</span> Geographic input and the spacing model at 42,032 updates. Every input station and connection is retained. Boston is excluded from training; this is the latest saved spacing checkpoint, shown with one fixed sampling seed.</figcaption>
   </figure>
   <nav class="contents" aria-label="Article contents"><a href="#introduction">Introduction</a><a href="#what-makes-the-problem-difficult">Analysis</a><a href="#experiments">Experiments</a><a href="#architecture">Architecture</a><a href="#what-i-would-do-next">Next steps</a><a href="#references">References</a></nav>
   <main id="article" class="article">
     <h2 id="introduction">Introduction</h2>
+<figure class="wide historical-map"><a href="assets/harry-beck-1933.jpg" target="_blank" rel="noopener"><img src="assets/harry-beck-1933.jpg" width="1783" height="1200" loading="lazy" alt="Harry Beck’s 1933 London Underground map, with straightened routes, expanded central London and compressed suburban branches"></a><figcaption><span class="figure-label">London Underground, 1933.</span> Harry Beck’s diagram makes the trade visible. Image © Transport for London, via the <a href="https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933">London Transport Museum</a>.</figcaption></figure>
 <p>A subway map makes a deliberate trade. It gives up geographic accuracy to make a journey easier to understand. A winding track becomes a straight line. Stations in a crowded city center move apart, while long stretches into the suburbs shrink. The connections stay the same, but the drawing changes almost everywhere.</p>
 <p>The Boston T map was the starting point for this project. Comparing its schematic with the actual network raises a question I wanted to explore with deep learning. Can a model learn how to make these simplifications for a network it has never seen?</p>
 <p>The task is to redraw an existing system. Every station, connection and route must survive. Within those constraints, the model can move stations and introduce bends between them. I care about long straight sections, useful spacing, clear transfers and a recognizable overall geography. Matching one designer’s coordinates is only a possible means of learning those habits.</p>

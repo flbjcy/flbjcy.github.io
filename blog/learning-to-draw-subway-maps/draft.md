@@ -4,11 +4,15 @@ Jia Hao Liang · November 30, 2026 · Research notebook
 
 ![Boston geography and the structured model output](assets/boston.svg)
 
-Boston, redrawn. Geographic input and the latest saved spacing output at 42,032 updates; Boston is excluded from training.
+Boston. Geographic input and the latest saved spacing output at 42,032 updates; Boston is excluded from training.
 
 <!-- The header and opening figure live in template.html. This file contains editable article prose. -->
 
 ## Introduction
+
+![Harry Beck’s 1933 London Underground map](assets/harry-beck-1933.jpg)
+
+London Underground, 1933. Harry Beck’s diagram makes the trade visible. Image © Transport for London, via the [London Transport Museum](https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933).
 
 A subway map makes a deliberate trade. It gives up geographic accuracy to make a journey easier to understand. A winding track becomes a straight line. Stations in a crowded city center move apart, while long stretches into the suburbs shrink. The connections stay the same, but the drawing changes almost everywhere.
 

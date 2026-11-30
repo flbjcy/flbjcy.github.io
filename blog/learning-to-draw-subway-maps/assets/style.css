@@ -26,3 +26,5 @@
 @media(max-width:600px){.hero picture,.wide>a>picture{aspect-ratio:500/1120}}
 
 @media(max-width:600px){.project-links{flex-wrap:wrap;gap:14px 20px}}
+.article>.historical-map{max-width:900px;width:100%;justify-self:center;margin-top:0}.historical-map img{height:auto}.historical-map>a{border:0}.historical-map figcaption{max-width:740px}
+@media(max-width:800px){.article>.historical-map{width:auto}}
