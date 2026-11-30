@@ -8,4 +8,4 @@
 
 .article>.flow-figure{max-width:900px;width:100%;justify-self:center}.flow-figure img{height:auto}.flow-figure figcaption{padding:0 18px}.contents{font-size:14px}html{scroll-padding-top:24px}
 
-@media(min-width:900px){.masthead h1{font-size:clamp(44px,5.2vw,78px);white-space:nowrap}.masthead .dek{font-size:clamp(20px,1.8vw,25px);white-space:nowrap}}
+@media(min-width:900px){.masthead h1{font-size:clamp(44px,5.2vw,78px);white-space:nowrap}}
