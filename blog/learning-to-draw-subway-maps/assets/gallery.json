@@ -1,22 +1,22 @@
 {
   "london": {
     "name": "London",
-    "step": "41,000",
-    "caption": "London \u00b7 41,000 updates. An OSM rail-network snapshot including Underground, DLR and other represented rail services. All input stations and connections are retained; this is a single fixed-seed output."
+    "step": "42,032",
+    "caption": "London \u00b7 42,032 updates. An OSM rail-network snapshot including Underground, DLR and other represented rail services. All input stations and connections are retained; this is a single fixed-seed output."
   },
   "hong-kong": {
     "name": "Hong Kong",
-    "step": "41,000",
-    "caption": "Hong Kong \u00b7 41,000 updates. A geographic network used in training; this is a training-network example. All input stations and connections are retained; this is a single fixed-seed output."
+    "step": "42,032",
+    "caption": "Hong Kong \u00b7 42,032 updates. A geographic network used in training; this is a training-network example. All input stations and connections are retained; this is a single fixed-seed output."
   },
   "new-york": {
     "name": "New York",
-    "step": "41,000",
-    "caption": "New York \u00b7 41,000 updates. The New York City subway snapshot, with source transfer connections retained. All input stations and connections are retained; this is a single fixed-seed output."
+    "step": "42,032",
+    "caption": "New York \u00b7 42,032 updates. The New York City subway snapshot, with source transfer connections retained. All input stations and connections are retained; this is a single fixed-seed output."
   },
   "nanjing": {
     "name": "Nanjing",
-    "step": "41,000",
-    "caption": "Nanjing \u00b7 41,000 updates. A whole-network OSM input. Human training included a local Nanjing example. All input stations and connections are retained; this is a single fixed-seed output."
+    "step": "42,032",
+    "caption": "Nanjing \u00b7 42,032 updates. A whole-network OSM input. Human training included a local Nanjing example. All input stations and connections are retained; this is a single fixed-seed output."
   }
 }

@@ -5,7 +5,7 @@ document.querySelectorAll('[data-city]').forEach(button => button.addEventListen
   const image=document.getElementById('gallery-image');
   image.src=`assets/${city}.svg?v=${info.step.replaceAll(',','')}`;
   document.getElementById('gallery-mobile').srcset=`assets/${city}-mobile.svg?v=${info.step.replaceAll(',','')}`;
-  image.alt=`${info.name} geographic network and structured model output at ${info.step} updates`;
+  image.alt=`${info.name} geographic network and spacing model output at ${info.step} updates`;
   document.getElementById('gallery-link').href=image.src;
   document.getElementById('gallery-caption').textContent=info.caption;
   document.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));

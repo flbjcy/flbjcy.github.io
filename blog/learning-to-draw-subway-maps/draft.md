@@ -4,7 +4,7 @@ Jia Hao Liang · November 30, 2026 · Research notebook
 
 ![Boston geography and the structured model output](assets/boston.svg)
 
-Boston, redrawn. Geographic input and the development-selected 41,000-update output; Boston is excluded from training.
+Boston, redrawn. Geographic input and the latest saved spacing output at 42,032 updates; Boston is excluded from training.
 
 <!-- The header and opening figure live in template.html. This file contains editable article prose. -->
 
@@ -16,7 +16,7 @@ The Boston T map was the starting point for this project. Comparing its schemati
 
 The task is to redraw an existing system. Every station, connection and route must survive. Within those constraints, the model can move stations and introduce bends between them. I care about long straight sections, useful spacing, clear transfers and a recognizable overall geography. Matching one designer’s coordinates is only a possible means of learning those habits.
 
-This post follows the experiments that led to the current model, a conditional graph diffusion model with a structured geometric decoder. Boston above is from the checkpoint selected on the development networks. The results are encouraging, but uneven. This post records the November 30 results, including what improved and what still fails.
+This post follows the experiments that led to the current model, a conditional graph diffusion model with a structured geometric decoder. Boston above is from the latest saved spacing checkpoint. The results are encouraging, but uneven. This post records the November 30 results, including what improved and what still fails.
 
 ## What makes the problem difficult
 
@@ -32,15 +32,15 @@ These trade-offs are established problems in metro-map drawing. [KIT’s work on
 
 ### Start with the drawings
 
-The opening Boston example comes from the development-selected structured control at 41,000 updates. It retains all 124 input stations and 125 connections, with no measured crossings in this sample. Below are London, Hong Kong, New York and Nanjing from that same frozen checkpoint. These networks expose different difficulties, from long suburban branches to dense interchanges. Straight sections alone do not settle how the whole map should fit together.
+The opening Boston example comes from the spacing model at 42,032 updates. It retains all 124 input stations and 125 connections, with two measured crossing pairs in this sample. Below are London, Hong Kong, New York and Nanjing from that same frozen checkpoint. These networks expose different difficulties, from long suburban branches to dense interchanges. Straight sections alone do not settle how the whole map should fit together.
 
 ![London geographic network and generated map](assets/london.svg)
 
-London from the frozen structured-control checkpoint. See the web article for Hong Kong, New York and Nanjing.
+London from the frozen spacing checkpoint. See the web article for Hong Kong, New York and Nanjing.
 
-The [full map gallery](gallery/) contains **114 network snapshots** from the same checkpoint. Search by city, inspect the geographic input beside the generated drawing, or explore the coverage map. Training networks and reserved cities are labeled separately. The collection includes difficult results, rather than only the most attractive examples.
+The [full map gallery](gallery/) contains **114 network snapshots from both models**. Spacing (42,032 updates) is shown first. Select Control (41,000 updates) or Side by side to compare them on each city. Search by city, inspect the geographic input, or explore the coverage map. Training networks and reserved cities are labeled separately. The collection includes difficult results, rather than only the most attractive examples.
 
-The larger networks remain difficult. On these samples, the audit counts 90 introduced crossing pairs in London and 142 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
+The larger networks remain difficult. On these samples, the audit counts 81 introduced crossing pairs in London and 210 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
 
 These examples have different relationships to training. Hong Kong contributes geographic training data, and Nanjing contributes a local human-layout example. London and New York are additional inference inputs. This selection is an inspection of model behavior, not a controlled generalization benchmark. The figures use saved model coordinates and paths, with no manual straightening. Both panels in each pair share a scale and orientation. Station labels are omitted to make the geometry visible; automated label placement is still unfinished.
 
@@ -60,7 +60,7 @@ The strongest saved control checkpoint is at **41,000 updates**. On the same sev
 | Spacing | 41,000 | 0.569 | 42 | 9 |
 | Spacing | 42,000 | 0.586 | 50 | 16 |
 
-The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the main figures and gallery use the saved 41,000-update control rather than the latest weights. Selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities.
+The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the control option uses the saved 41,000-update checkpoint rather than the latest weights. Control selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities. The opening figures and default gallery view show the spacing model at 42,032 updates. That presentation choice does not establish that spacing wins across every network or metric.
 
 The control saved 42,853 updates and the spacing run saved 42,032. Both stopped cleanly before their six-hour allocations ended, but their continuation jobs were held by a cluster environment-loading error. These are the results available for this release, not completed 50,000-update runs. The earlier geometry-only experiment stopped at 34,273 updates and remains a historical comparison.
 
