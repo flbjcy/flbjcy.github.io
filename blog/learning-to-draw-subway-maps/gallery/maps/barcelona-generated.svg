@@ -1,0 +1,471 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 500 520" role="img"><title>Barcelona · Control model · 41,000 updates</title><rect x="0" y="20" width="500" height="520" fill="#fffbec"/><polyline points="192.626,352.251 181.680,341.305" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.680,341.305 181.630,341.255 181.630,321.895" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.630,321.895 188.120,315.405" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="188.120,315.405 193.261,310.264" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="193.261,310.264 198.343,305.181" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="198.343,305.181 204.516,299.009 204.941,299.009" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.941,299.009 217.583,299.009 218.716,297.876" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.716,297.876 226.589,290.003" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="226.589,290.003 236.667,279.925" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.667,279.925 248.630,279.925" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="248.630,279.925 256.605,279.925 259.445,282.765" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.445,282.765 269.494,272.716" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="269.494,272.716 277.211,264.999" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="277.211,264.999 286.867,255.343 286.867,254.839" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="286.867,254.839 295.125,254.839 297.404,252.560" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.404,252.560 303.080,246.884 303.080,246.344" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.080,246.344 314.213,246.344 317.366,243.191" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="317.366,243.191 328.404,232.153" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.404,232.153 328.404,213.757 330.787,211.374" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.787,211.374 330.787,194.508 328.423,192.144" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.423,192.144 328.837,191.730 328.837,178.343" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,178.343 328.837,164.308" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,164.308 328.837,147.045" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,147.045 328.837,146.343 337.759,137.421" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.759,137.421 347.075,128.105" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="347.075,128.105 356.429,118.751" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="356.429,118.751 365.712,109.467" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365.712,109.467 374.852,100.328" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="374.852,100.328 387.004,88.176" fill="none" stroke="#ce1832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298.210,279.807 287.714,269.311" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="286.867,254.839 286.867,268.464 287.714,269.311" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="286.867,254.839 286.867,249.387 293.223,243.032" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="293.223,243.032 303.545,232.709" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.545,232.709 305.418,230.836 305.418,222.179" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.418,222.179 305.418,207.641" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.418,207.641 312.926,207.641 318.028,202.540" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.423,192.144 318.028,202.540" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.423,192.144 341.513,179.054" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="341.513,179.054 351.481,169.086" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="351.481,169.086 363.051,157.516 365.162,157.516" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365.162,157.516 379.136,143.543" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="379.136,143.543 389.833,132.846" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="389.833,132.846 396.508,126.171 406.899,126.171" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="406.899,126.171 406.899,124.835 420.025,111.708" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="420.025,111.708 420.025,105.470 426.432,99.064" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="426.432,99.064 434.710,90.785" fill="none" stroke="#933a8b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 199.822,263.344 206.254,256.912" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.254,256.912 213.954,256.912 218.281,252.585" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 227.304,261.608" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="227.304,261.608 233.049,267.352 234.767,267.352" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="234.767,267.352 247.487,267.352" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.487,267.352 247.487,270.807 252.230,275.550" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.445,282.765 252.230,275.550" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.445,282.765 262.403,279.807 278.235,279.807" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298.210,279.807 278.235,279.807" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298.210,279.807 305.213,279.807 307.693,277.326" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="307.693,277.326 307.693,264.561" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.404,252.560 307.693,262.849 307.693,264.561" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.404,252.560 293.223,248.378 293.223,243.032" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="293.223,243.032 292.438,243.032 279.287,229.881" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="279.287,229.881 265.819,216.413" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.819,216.413 255.478,206.072" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="255.478,206.072 247.314,197.908 247.314,194.864" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.314,194.864 247.314,180.204" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.314,180.204 247.314,161.057" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.314,161.057 257.122,161.057 264.284,153.895" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="264.284,153.895 275.067,143.112" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.067,143.112 285.807,132.372" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="285.807,132.372 296.406,121.773" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="296.406,121.773 307.063,111.115" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="307.063,111.115 321.084,97.095" fill="none" stroke="#49ab3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321.084,97.095 321.084,120.903" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321.084,120.903 321.084,139.125" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321.084,139.125 321.084,147.900 310.366,158.618" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310.366,158.618 296.945,172.039" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="296.945,172.039 295.151,173.833 295.151,185.912" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="295.151,185.912 295.151,200.601" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="295.151,200.601 295.151,219.544" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="295.151,219.544 295.151,231.653" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="293.223,243.032 295.151,241.104 295.151,231.653" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.080,246.344 296.535,246.344 293.223,243.032" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.080,246.344 311.111,246.344 317.237,252.470" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="317.237,252.470 326.507,261.740" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="326.507,261.740 326.507,261.517 340.868,247.156" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="340.868,247.156 353.798,234.225" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="353.798,234.225 363.762,224.261" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="363.762,224.261 370.913,217.111 370.913,213.366" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.913,213.366 370.913,195.208" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.913,195.208 375.421,195.208 385.573,185.056" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="385.573,185.056 385.573,178.072 381.467,173.966" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="381.467,173.966 372.413,164.912" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365.162,157.516 365.162,157.661 372.413,164.912" fill="none" stroke="#f5a728" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.050,325.007 146.124,325.007" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="146.124,325.007 161.214,325.007" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="161.214,325.007 162.988,325.007 172.276,315.719" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172.276,315.719 182.782,305.212" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182.782,305.212 193.280,294.715" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="193.280,294.715 206.762,281.233" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.762,281.233 208.070,279.925 221.441,279.925" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.667,279.925 221.441,279.925" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.667,279.925 247.487,269.105 247.487,267.352" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.487,267.352 247.487,261.681 256.416,252.752" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="256.416,252.752 266.372,242.796" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="279.287,229.881 266.372,242.796" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="279.287,229.881 289.624,219.544 295.151,219.544" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.418,207.641 295.151,217.909 295.151,219.544" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.418,207.641 305.418,188.483" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.418,188.483 305.418,187.727 315.262,177.882" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,164.308 315.262,177.882" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,164.308 323.148,158.618 320.777,158.618" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310.366,158.618 320.777,158.618" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310.366,158.618 300.756,168.228" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300.756,168.228 297.331,171.653 291.745,171.653" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="291.745,171.653 281.327,171.653" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="281.327,171.653 270.841,171.653" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="270.841,171.653 260.304,171.653" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.314,161.057 249.708,161.057 260.304,171.653" fill="none" stroke="#1279bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="203.954,226.267 205.402,227.715 217.317,227.715" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="217.317,227.715 227.213,227.715" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="227.213,227.715 236.576,227.715" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.576,227.715 245.964,227.715" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="245.964,227.715 255.456,227.715" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="255.456,227.715 259.224,227.715 265.154,221.785" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.154,221.785 266.629,221.785 281.463,236.618" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.404,252.560 281.463,236.618" fill="none" stroke="#7676b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.404,252.560 281.463,236.618" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.154,221.785 266.629,221.785 281.463,236.618" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.154,221.785 258.478,221.785 255.384,218.690" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="255.384,218.690 249.365,212.672" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="249.365,212.672 243.329,206.635" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="243.329,206.635 237.284,200.590" fill="none" stroke="#a75a2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.445,282.765 244.391,297.819" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244.391,297.819 232.737,309.473" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="232.737,309.473 218.475,323.735 218.475,324.839" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.475,324.839 204.854,324.839" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.854,324.839 194.015,324.839" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.630,321.895 184.574,324.839 194.015,324.839" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.630,321.895 181.138,321.402 147.781,321.402" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="147.781,321.402 121.029,321.402" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="121.029,321.402 93.425,321.402" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="93.425,321.402 65.290,321.402" fill="none" stroke="#db89b7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,164.308 328.837,159.400 344.271,143.966" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="344.271,143.966 363.099,125.138" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="363.099,125.138 375.061,113.176" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="375.061,113.176 384.230,104.007" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="387.004,88.176 387.004,101.233 384.230,104.007" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="387.004,88.176 371.669,88.176" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="371.669,88.176 359.857,88.176" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="359.857,88.176 353.490,88.176 349.560,84.245" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 196.083,270.553 206.762,281.233" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.941,299.009 204.941,283.054 206.762,281.233" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.941,299.009 204.941,313.604 208.061,316.724" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.475,324.839 216.176,324.839 208.061,316.724" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.475,324.839 218.475,346.608" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.475,346.608 218.475,353.960 225.646,361.132" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="225.646,361.132 202.320,361.132" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="202.320,361.132 186.764,361.132 181.123,366.773" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.123,366.773 164.179,383.717" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="164.179,383.717 164.179,405.408" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="164.179,405.408 164.179,427.109" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="164.179,427.109 164.179,445.618 161.718,448.078" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="161.718,448.078 145.990,463.806" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="145.990,463.806 130.041,479.755" fill="none" stroke="#ea6636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.941,299.009 204.941,283.054 206.762,281.233" fill="none" stroke="#1AA0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.941,299.009 204.941,313.604 208.061,316.724" fill="none" stroke="#1AA0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="208.061,316.724 218.170,326.833 221.383,326.833" fill="none" stroke="#1AA0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="221.383,326.833 235.204,326.833" fill="none" stroke="#1AA0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="235.204,326.833 249.082,326.833" fill="none" stroke="#1AA0E0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.837,164.308 328.837,159.400 344.271,143.966" fill="none" stroke="#1aa0e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="344.271,143.966 363.099,125.138" fill="none" stroke="#1aa0e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="363.099,125.138 376.529,111.708 380.083,111.708" fill="none" stroke="#1aa0e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="380.083,111.708 397.355,111.708" fill="none" stroke="#1aa0e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="420.025,111.708 397.355,111.708" fill="none" stroke="#1aa0e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321.084,97.095 315.689,97.095 314.562,95.968" fill="none" stroke="#97bf31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="314.562,95.968 310.698,92.104" fill="none" stroke="#97bf31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310.698,92.104 306.870,88.276" fill="none" stroke="#97bf31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="306.870,88.276 303.051,84.457" fill="none" stroke="#97bf31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="203.954,226.267 205.402,227.715 217.317,227.715" fill="none" stroke="#b6b4d9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.692,242.389 240.146,249.935" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.146,249.935 237.496,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 213.954,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.254,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 199.822,263.344 206.254,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 186.790,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.790,263.344 178.738,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="178.738,263.344 176.746,263.344 172.506,267.584" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172.506,267.584 166.893,273.197" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="166.893,273.197 161.274,278.817" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="161.274,278.817 155.597,284.493" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="155.597,284.493 149.916,290.175" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.916,290.175 143.338,296.753" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.338,296.753 143.338,308.719 143.037,309.020" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.037,309.020 135.818,316.240" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.050,325.007 135.818,316.240" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.050,325.007 124.425,325.007 118.981,319.563" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="118.981,319.563 112.853,313.435" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="112.853,313.435 106.534,307.116" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.692,242.389 240.146,249.935" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.146,249.935 237.496,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 213.954,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.254,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 199.822,263.344 206.254,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 186.790,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.790,263.344 178.738,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="178.738,263.344 176.746,263.344 172.506,267.584" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172.506,267.584 166.893,273.197" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="166.893,273.197 161.274,278.817" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="161.274,278.817 155.597,284.493" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="155.597,284.493 149.916,290.175" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.916,290.175 143.338,296.753" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.338,296.753 143.338,308.719 143.037,309.020" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.037,309.020 135.818,316.240" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.050,325.007 135.818,316.240" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.050,325.007 124.425,325.007 118.981,319.563" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="118.981,319.563 112.853,313.435" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="112.853,313.435 106.534,307.116" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="106.534,307.116 115.371,298.278" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="115.371,298.278 120.855,292.795 124.740,292.795" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.740,292.795 136.308,292.795" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="247.692,242.389 240.146,249.935" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240.146,249.935 237.496,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 230.753,252.585" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.281,252.585 213.954,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.254,256.912 213.157,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 199.822,263.344 206.254,256.912" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.083,263.344 186.790,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.790,263.344 178.738,263.344" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="178.738,263.344 176.746,263.344 172.506,267.584" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172.506,267.584 166.893,273.197" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="166.893,273.197 161.274,278.817" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="161.274,278.817 155.597,284.493" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="155.597,284.493 149.916,290.175" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.916,290.175 143.338,296.753" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.338,296.753 133.750,287.165" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="133.750,287.165 126.120,279.534" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="126.120,279.534 118.811,272.225 118.441,272.225" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="118.441,272.225 107.823,272.225" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="107.823,272.225 97.109,272.225" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="340.868,247.156 333.737,240.025" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.404,232.153 328.404,234.692 333.737,240.025" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.404,232.153 328.404,221.267" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.787,211.374 328.404,213.757 328.404,221.267" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.787,211.374 340.198,201.963" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="340.198,201.963 346.954,195.208 347.549,195.208" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="347.549,195.208 357.662,195.208" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.913,195.208 357.662,195.208" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.913,195.208 375.421,195.208 385.573,185.056" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="385.573,185.056 385.573,183.906 391.115,178.363" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="391.115,178.363 396.020,173.458" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="396.020,173.458 402.357,167.121" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="402.357,167.121 411.756,157.722 411.756,154.905" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.787,211.374 330.787,206.538 337.648,199.678" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.648,199.678 345.856,191.469" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.856,191.469 354.008,183.317" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="354.008,183.317 362.145,175.180" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="372.413,164.912 362.145,175.180" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="372.413,164.912 373.646,166.145 379.024,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="379.024,166.145 386.132,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="386.132,166.145 395.752,156.525" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="395.752,156.525 403.201,149.076" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="403.201,149.076 406.899,145.378 406.899,139.845" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="406.899,126.171 406.899,139.845" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="406.899,126.171 406.899,124.835 420.025,111.708" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="402.357,167.121 411.756,157.722 411.756,154.905" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="402.357,167.121 401.381,166.145 394.437,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="386.132,166.145 394.437,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="379.024,166.145 386.132,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="372.413,164.912 373.646,166.145 379.024,166.145" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="372.413,164.912 362.145,175.180" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="354.008,183.317 362.145,175.180" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.856,191.469 354.008,183.317" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="337.648,199.678 345.856,191.469" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.787,211.374 330.787,206.538 337.648,199.678" fill="none" stroke="#0e7565" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192.626" cy="352.251" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Hospital de Bellvitge</title></circle>
+<circle cx="181.680" cy="341.305" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Bellvitge</title></circle>
+<circle cx="181.630" cy="321.895" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Av. Carrilet</title></circle>
+<circle cx="188.120" cy="315.405" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Rambla Just Oliveras</title></circle>
+<circle cx="193.261" cy="310.264" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Serra</title></circle>
+<circle cx="198.343" cy="305.181" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Florida</title></circle>
+<circle cx="204.941" cy="299.009" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Torrassa</title></circle>
+<circle cx="218.716" cy="297.876" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Santa Eulalia</title></circle>
+<circle cx="226.589" cy="290.003" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Mercat Nou</title></circle>
+<circle cx="236.667" cy="279.925" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Placa de Sants</title></circle>
+<circle cx="248.630" cy="279.925" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Hostafrancs</title></circle>
+<circle cx="259.445" cy="282.765" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Espanya</title></circle>
+<circle cx="269.494" cy="272.716" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Rocafort</title></circle>
+<circle cx="277.211" cy="264.999" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Urgell</title></circle>
+<circle cx="286.867" cy="254.839" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Universitat</title></circle>
+<circle cx="297.404" cy="252.560" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Catalunya</title></circle>
+<circle cx="303.080" cy="246.344" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Urquinaona</title></circle>
+<circle cx="317.366" cy="243.191" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Arc de Triomf</title></circle>
+<circle cx="328.404" cy="232.153" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Marina</title></circle>
+<circle cx="330.787" cy="211.374" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Glories</title></circle>
+<circle cx="328.423" cy="192.144" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Clot</title></circle>
+<circle cx="328.837" cy="178.343" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Navas</title></circle>
+<circle cx="328.837" cy="164.308" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Sagrera</title></circle>
+<circle cx="328.837" cy="147.045" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fabra i Puig</title></circle>
+<circle cx="337.759" cy="137.421" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Andreu</title></circle>
+<circle cx="347.075" cy="128.105" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Torras i Bages</title></circle>
+<circle cx="356.429" cy="118.751" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Trinitat Vella</title></circle>
+<circle cx="365.712" cy="109.467" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Baro de Viver</title></circle>
+<circle cx="374.852" cy="100.328" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Santa Coloma</title></circle>
+<circle cx="387.004" cy="88.176" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fondo</title></circle>
+<circle cx="298.210" cy="279.807" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Paral lel</title></circle>
+<circle cx="287.714" cy="269.311" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Antoni</title></circle>
+<circle cx="293.223" cy="243.032" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Passeig de Gracia</title></circle>
+<circle cx="303.545" cy="232.709" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Tetuan</title></circle>
+<circle cx="305.418" cy="222.179" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Monumental</title></circle>
+<circle cx="305.418" cy="207.641" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sagrada Familia</title></circle>
+<circle cx="318.028" cy="202.540" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Encants</title></circle>
+<circle cx="341.513" cy="179.054" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Bac de Roda</title></circle>
+<circle cx="351.481" cy="169.086" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Marti</title></circle>
+<circle cx="365.162" cy="157.516" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Pau</title></circle>
+<circle cx="379.136" cy="143.543" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Verneda</title></circle>
+<circle cx="389.833" cy="132.846" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Artigues Sant Adria</title></circle>
+<circle cx="406.899" cy="126.171" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Roc</title></circle>
+<circle cx="420.025" cy="111.708" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Gorg</title></circle>
+<circle cx="426.432" cy="99.064" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pep Ventura</title></circle>
+<circle cx="434.710" cy="90.785" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Badalona Pompeu Fabra</title></circle>
+<circle cx="196.083" cy="263.344" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Zona Universitaria</title></circle>
+<circle cx="206.254" cy="256.912" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Palau Reial</title></circle>
+<circle cx="218.281" cy="252.585" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Maria Cristina</title></circle>
+<circle cx="227.304" cy="261.608" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Les Corts</title></circle>
+<circle cx="234.767" cy="267.352" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Placa del Centre</title></circle>
+<circle cx="247.487" cy="267.352" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sants Estacio</title></circle>
+<circle cx="252.230" cy="275.550" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Tarragona</title></circle>
+<circle cx="278.235" cy="279.807" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Poble Sec</title></circle>
+<circle cx="307.693" cy="277.326" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Drassanes</title></circle>
+<circle cx="307.693" cy="264.561" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Liceu</title></circle>
+<circle cx="279.287" cy="229.881" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Diagonal</title></circle>
+<circle cx="265.819" cy="216.413" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fontana</title></circle>
+<circle cx="255.478" cy="206.072" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Lesseps</title></circle>
+<circle cx="247.314" cy="194.864" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Vallcarca</title></circle>
+<circle cx="247.314" cy="180.204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Penitents</title></circle>
+<circle cx="247.314" cy="161.057" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Vall d&#x27;Hebron</title></circle>
+<circle cx="264.284" cy="153.895" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Montbau</title></circle>
+<circle cx="275.067" cy="143.112" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Mundet</title></circle>
+<circle cx="285.807" cy="132.372" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Valldaura</title></circle>
+<circle cx="296.406" cy="121.773" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Canyelles</title></circle>
+<circle cx="307.063" cy="111.115" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Roquetes</title></circle>
+<circle cx="321.084" cy="97.095" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Trinitat Nova</title></circle>
+<circle cx="321.084" cy="120.903" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Via Julia</title></circle>
+<circle cx="321.084" cy="139.125" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Llucmajor</title></circle>
+<circle cx="310.366" cy="158.618" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Maragall</title></circle>
+<circle cx="296.945" cy="172.039" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Guinardo Hospital de Sant Pau</title></circle>
+<circle cx="295.151" cy="185.912" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Alfons X</title></circle>
+<circle cx="295.151" cy="200.601" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Joanic</title></circle>
+<circle cx="295.151" cy="219.544" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Verdaguer</title></circle>
+<circle cx="295.151" cy="231.653" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Girona</title></circle>
+<circle cx="317.237" cy="252.470" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Jaume I</title></circle>
+<circle cx="326.507" cy="261.740" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Barceloneta</title></circle>
+<circle cx="340.868" cy="247.156" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ciutadella Vila Olimpica</title></circle>
+<circle cx="353.798" cy="234.225" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Bogatell</title></circle>
+<circle cx="363.762" cy="224.261" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Llacuna</title></circle>
+<circle cx="370.913" cy="213.366" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Poblenou</title></circle>
+<circle cx="370.913" cy="195.208" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Selva de Mar</title></circle>
+<circle cx="385.573" cy="185.056" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:El Maresme Forum</title></circle>
+<circle cx="381.467" cy="173.966" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Besos Mar</title></circle>
+<circle cx="372.413" cy="164.912" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Besos</title></circle>
+<circle cx="127.050" cy="325.007" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Cornella Centre</title></circle>
+<circle cx="146.124" cy="325.007" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Gavarra</title></circle>
+<circle cx="161.214" cy="325.007" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Ildefons</title></circle>
+<circle cx="172.276" cy="315.719" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Boixeres</title></circle>
+<circle cx="182.782" cy="305.212" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Vidalet</title></circle>
+<circle cx="193.280" cy="294.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pubilla Cases</title></circle>
+<circle cx="206.762" cy="281.233" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Collblanc</title></circle>
+<circle cx="221.441" cy="279.925" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Badal</title></circle>
+<circle cx="256.416" cy="252.752" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Entenca</title></circle>
+<circle cx="266.372" cy="242.796" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Hospital Clinic</title></circle>
+<circle cx="305.418" cy="188.483" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Pau Dos de Maig</title></circle>
+<circle cx="315.262" cy="177.882" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Camp de l&#x27;Arpa</title></circle>
+<circle cx="320.777" cy="158.618" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Congres</title></circle>
+<circle cx="300.756" cy="168.228" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Virrei Amat</title></circle>
+<circle cx="291.745" cy="171.653" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Vilapicina</title></circle>
+<circle cx="281.327" cy="171.653" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Horta</title></circle>
+<circle cx="270.841" cy="171.653" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:El Carmel</title></circle>
+<circle cx="260.304" cy="171.653" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Teixonera</title></circle>
+<circle cx="203.954" cy="226.267" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Reina Elisenda</title></circle>
+<circle cx="217.317" cy="227.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sarria</title></circle>
+<circle cx="227.213" cy="227.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Les Tres Torres</title></circle>
+<circle cx="236.576" cy="227.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Bonanova</title></circle>
+<circle cx="245.964" cy="227.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Muntaner</title></circle>
+<circle cx="255.456" cy="227.715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Gervasi</title></circle>
+<circle cx="265.154" cy="221.785" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Gracia</title></circle>
+<circle cx="281.463" cy="236.618" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Provenca</title></circle>
+<circle cx="255.384" cy="218.690" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pl. Molina</title></circle>
+<circle cx="249.365" cy="212.672" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Padua</title></circle>
+<circle cx="243.329" cy="206.635" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:El Putxet</title></circle>
+<circle cx="237.284" cy="200.590" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Av. Tibidabo</title></circle>
+<circle cx="244.391" cy="297.819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Magoria La Campana</title></circle>
+<circle cx="232.737" cy="309.473" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ildefons Cerda</title></circle>
+<circle cx="218.475" cy="324.839" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Europa Fira</title></circle>
+<circle cx="204.854" cy="324.839" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Gornal</title></circle>
+<circle cx="194.015" cy="324.839" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Josep</title></circle>
+<circle cx="147.781" cy="321.402" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Almeda</title></circle>
+<circle cx="121.029" cy="321.402" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Cornella Riera</title></circle>
+<circle cx="93.425" cy="321.402" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Boi</title></circle>
+<circle cx="65.290" cy="321.402" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Moli Nou Ciutat Cooperativa</title></circle>
+<circle cx="344.271" cy="143.966" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Onze de Setembre</title></circle>
+<circle cx="363.099" cy="125.138" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Bon Pastor</title></circle>
+<circle cx="375.061" cy="113.176" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Peixauet</title></circle>
+<circle cx="384.230" cy="104.007" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Santa Rosa</title></circle>
+<circle cx="371.669" cy="88.176" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Esglesia Major</title></circle>
+<circle cx="359.857" cy="88.176" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Singuerlin</title></circle>
+<circle cx="349.560" cy="84.245" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Zam</title></circle>
+<circle cx="208.061" cy="316.724" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Tries Gornal</title></circle>
+<circle cx="218.475" cy="346.608" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fira</title></circle>
+<circle cx="225.646" cy="361.132" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Parc Logistic</title></circle>
+<circle cx="202.320" cy="361.132" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Mercabarna</title></circle>
+<circle cx="181.123" cy="366.773" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Les Moreres</title></circle>
+<circle cx="164.179" cy="383.717" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:El Prat Estacio</title></circle>
+<circle cx="164.179" cy="405.408" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Centric</title></circle>
+<circle cx="164.179" cy="427.109" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Parc Nou</title></circle>
+<circle cx="161.718" cy="448.078" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Mas Blau</title></circle>
+<circle cx="145.990" cy="463.806" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Aeroport T2</title></circle>
+<circle cx="130.041" cy="479.755" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Aeroport T1</title></circle>
+<circle cx="221.383" cy="326.833" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Provencana</title></circle>
+<circle cx="235.204" cy="326.833" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Foneria</title></circle>
+<circle cx="249.082" cy="326.833" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Foc</title></circle>
+<circle cx="380.083" cy="111.708" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Llefia</title></circle>
+<circle cx="397.355" cy="111.708" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Salut</title></circle>
+<circle cx="314.562" cy="95.968" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Casa de l&#x27;Aigua</title></circle>
+<circle cx="310.698" cy="92.104" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Torre Baro Vallbona</title></circle>
+<circle cx="306.870" cy="88.276" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ciutat Meridiana</title></circle>
+<circle cx="303.051" cy="84.457" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Cuias</title></circle>
+<circle cx="247.692" cy="242.389" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Francesc Macia</title></circle>
+<circle cx="240.146" cy="249.935" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:L&#x27;illa</title></circle>
+<circle cx="230.753" cy="252.585" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Numancia</title></circle>
+<circle cx="213.157" cy="256.912" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pius XII</title></circle>
+<circle cx="186.790" cy="263.344" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Av de Xile</title></circle>
+<circle cx="178.738" cy="263.344" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ernest Lluch</title></circle>
+<circle cx="172.506" cy="267.584" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Rigal</title></circle>
+<circle cx="166.893" cy="273.197" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ca n&#x27;Oliveres</title></circle>
+<circle cx="161.274" cy="278.817" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Clota</title></circle>
+<circle cx="155.597" cy="284.493" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pont d&#x27;Esplugues</title></circle>
+<circle cx="149.916" cy="290.175" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Sardana</title></circle>
+<circle cx="143.338" cy="296.753" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Montesa</title></circle>
+<circle cx="143.037" cy="309.020" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:El Pedro</title></circle>
+<circle cx="135.818" cy="316.240" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ignasi Iglesias</title></circle>
+<circle cx="118.981" cy="319.563" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Les Aigues</title></circle>
+<circle cx="112.853" cy="313.435" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fontsanta Fatjo</title></circle>
+<circle cx="106.534" cy="307.116" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Bon Viatge</title></circle>
+<circle cx="115.371" cy="298.278" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Fontsanta</title></circle>
+<circle cx="124.740" cy="292.795" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Centre Miquel Marti i Pol</title></circle>
+<circle cx="136.308" cy="292.795" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Llevant Les Planes</title></circle>
+<circle cx="133.750" cy="287.165" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Hospital de Sant Joan Despi TV3</title></circle>
+<circle cx="126.120" cy="279.534" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Rambla de Sant Just</title></circle>
+<circle cx="118.441" cy="272.225" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Walden</title></circle>
+<circle cx="107.823" cy="272.225" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Torreblanca</title></circle>
+<circle cx="97.109" cy="272.225" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Feliu Consell Comarcal</title></circle>
+<circle cx="333.737" cy="240.025" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Wellington</title></circle>
+<circle cx="328.404" cy="221.267" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Auditori Teatre Nacional</title></circle>
+<circle cx="340.198" cy="201.963" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Ca l&#x27;Aranyo</title></circle>
+<circle cx="347.549" cy="195.208" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Pere IV</title></circle>
+<circle cx="357.662" cy="195.208" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Fluvia</title></circle>
+<circle cx="391.115" cy="178.363" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Forum</title></circle>
+<circle cx="396.020" cy="173.458" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Cam Llima</title></circle>
+<circle cx="402.357" cy="167.121" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Central Termica del Besos</title></circle>
+<circle cx="411.756" cy="154.905" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Estacio de Sant Adria</title></circle>
+<circle cx="337.648" cy="199.678" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Farinera</title></circle>
+<circle cx="345.856" cy="191.469" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Can Jaumandreu</title></circle>
+<circle cx="354.008" cy="183.317" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Espronceda</title></circle>
+<circle cx="362.145" cy="175.180" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Marti de Provencals</title></circle>
+<circle cx="379.024" cy="166.145" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Alfons el Magnanim</title></circle>
+<circle cx="386.132" cy="166.145" r="2.6" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Parc del Besos</title></circle>
+<circle cx="395.752" cy="156.525" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Catalana</title></circle>
+<circle cx="403.201" cy="149.076" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Sant Joan Baptista</title></circle>
+<circle cx="406.899" cy="139.845" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:Encants de Sant Adria</title></circle>
+<circle cx="394.437" cy="166.145" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>barcelona:La Mina</title></circle></svg>
