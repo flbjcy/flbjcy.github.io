@@ -27,14 +27,14 @@ function render(){
   for(const arm of arms(r)){
    const frame=document.createElement('span'),label=document.createElement('span'),img=document.createElement('img');frame.className='card-drawing';label.className='card-model';label.textContent=models[arm].label;img.src=imagePath(r,arm);img.alt=`${displayName(r)}, ${models[arm].label}`;img.loading='lazy';img.width=500;img.height=520;frame.append(label,img);drawings.append(frame);
   }
-  const cap=document.createElement('span'),title=document.createElement('span'),detail=document.createElement('span');cap.className='card-caption';title.className='card-title';cityLabel(title,r);detail.className='card-details';detail.textContent=`${r.stations} stations · View all ${arms(r).length+1} maps ↗`;cap.append(title,detail);
+  const cap=document.createElement('span'),title=document.createElement('span'),detail=document.createElement('span');cap.className='card-caption';title.className='card-title';cityLabel(title,r);detail.className='card-details';detail.textContent=`${r.mode==='tram'?'Tramways · ':''}${r.stations} ${r.mode==='tram'?'stop points':'stations'} · View all ${arms(r).length+1} maps ↗`;cap.append(title,detail);
   b.append(drawings,cap);b.onclick=()=>openCity(r.id);return b;
  }));
  if(!visible.length){const p=document.createElement('p');p.textContent='No matching networks. Try another city name or filter.';$('cards').append(p)}
 }
 function updateViewer(){
  const r=catalog.find(x=>x.id===active);if(!r)return;
- cityLabel($('city-name'),r);$('city-meta').textContent=`${r.stations} stations · ${r.connections} connections`;
+ cityLabel($('city-name'),r);$('city-meta').textContent=`${r.mode==='tram'?'Tramways · ':''}${r.stations} ${r.mode==='tram'?'stop points':'stations'} · ${r.connections} connections`;
  const drawings=[{name:'Geographic input',src:`maps/${r.id}-geography.svg?v=${document.documentElement.dataset.catalogVersion}`},...arms(r).map(a=>({name:models[a].label,src:imagePath(r,a)}))];
  $('comparison-panels').replaceChildren(...drawings.map(d=>{const f=document.createElement('figure'),cap=document.createElement('figcaption'),img=document.createElement('img'),link=document.createElement('a');cap.textContent=d.name;img.src=d.src;img.alt=`${displayName(r)}, ${d.name}`;link.href=d.src;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label',`Open ${d.name} at full size`);link.append(img);f.append(cap,link);return f;}));
  $('vector-links').textContent='Select a map to open it at full size.';

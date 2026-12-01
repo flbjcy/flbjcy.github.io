@@ -42,7 +42,7 @@ The opening Boston example comes from the spacing model at 42,032 updates. It re
 
 London from the frozen spacing checkpoint. See the web article for Hong Kong, New York and Nanjing.
 
-The [full map gallery](gallery/) contains **329 network snapshots**, each with four generated drawings. Select a city to see all four alongside its geographic input, or search by English or local name. The collection includes difficult results as well as successful ones.
+The [full map gallery](gallery/) contains **332 network snapshots, including tramways**, each with four generated drawings. Select a city to see all four alongside its geographic input, or search by English or local name. The collection includes difficult results as well as successful ones.
 
 The larger networks remain difficult. On these samples, the audit counts 81 introduced crossing pairs in London and 210 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
 
