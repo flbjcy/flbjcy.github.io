@@ -4,3 +4,5 @@
 
 /* Endonyms stay beside English and wrap naturally on narrow cards. */
 .local-name{font-family:var(--sans);font-size:.72em;font-weight:400;line-height:1.5;overflow-wrap:anywhere}.card-title{line-height:1.3}.viewer-top h2{line-height:1.25;overflow-wrap:anywhere}
+
+.series-picker{display:flex;flex-wrap:wrap;gap:0;margin:0 0 18px;border-bottom:1px solid var(--line)}.series-picker button{border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font:16px var(--sans);padding:12px 20px 14px;text-align:left}.series-picker button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--blue)}.series-picker span{display:block;font-size:12px;margin-top:5px}.series-picker button:disabled{opacity:.4;cursor:not-allowed}.coverage a[aria-disabled=true]{opacity:.14;pointer-events:none}.coverage a[aria-disabled=true] circle{r:3}button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
