@@ -28,8 +28,8 @@ function syncPicker(){
  const final=series()==='final',current=catalog.find(r=>r.id===active);
  document.querySelectorAll('[data-series]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.series===series()));b.disabled=!!(b.closest('dialog')&&b.dataset.series==='final'&&current&&(!current.models.adamw||!current.models.opal));});
  for(const group of document.querySelectorAll('[data-model-picker]')){
-  if(group.dataset.series===series()){group.querySelectorAll('[data-model]').forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.model)));continue;}
-  group.dataset.series=series();
+  if(group.dataset.renderedSeries===series()){group.querySelectorAll('[data-model]').forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.model)));continue;}
+  group.dataset.renderedSeries=series();
   group.replaceChildren(...(final?['adamw','opal','final-both']:['spacing','control','both']).map(value=>{
    const b=document.createElement('button'),sub=document.createElement('span');b.type='button';b.dataset.model=value;b.setAttribute('aria-pressed',String(mode===value));
    b.append(document.createTextNode(models[value]?.name||'Side by side'));sub.textContent=models[value]?`${final?'Final · ':''}${models[value].step} updates`:'Compare both models';b.append(sub);b.onclick=()=>chooseModel(value);return b;
