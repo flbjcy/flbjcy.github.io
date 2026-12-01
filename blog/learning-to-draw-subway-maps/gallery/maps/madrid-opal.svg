@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 500 520" role="img"><title>Madrid · OPAL with Claude Opus · final 30,000 updates</title><rect x="0" y="20" width="500" height="520" fill="#fffbec"/><polyline points="245.2764,444.8430 250.9186,439.2008 250.9186,413.1802 258.3473,405.7515 265.7538,398.3450 268.8739,395.2249 268.8739,389.3165 268.8739,379.1424 268.8739,369.0783 268.8739,359.0977 268.8739,348.2902" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="245.2764,444.8430 240.2628,439.8293 236.5780,439.8293 226.8311,439.8293 217.1385,439.8293 207.4597,439.8293 197.7226,439.8293 187.8977,439.8293 175.4564,427.3880 163.0863,415.0179 154.1503,406.0819 147.5035,406.0819" fill="none" stroke="#a49a00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="245.2764,444.8430 234.6413,434.2079 229.6078,429.1744 222.9205,429.1744 208.9914,429.1744 194.8776,429.1744 180.6384,429.1744 166.3173,429.1744 151.9549,429.1744 137.5572,429.1744 123.1220,429.1744 108.6560,429.1744 94.1442,429.1744 79.7150,429.1744 83.8377,425.0517 83.8377,422.4467 83.8377,414.0253 83.8377,405.6294 84.2902,406.0819 99.5308,406.0819 115.2046,406.0819 130.6658,406.0819 147.5035,406.0819" fill="none" stroke="#a49a00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="186.5716,268.2107 190.7651,272.4042 191.7704,273.4095 191.7704,277.9168 191.7704,283.8270 191.7704,289.7456 191.7704,295.6970 191.7704,301.6418 191.7704,307.5219 191.7704,313.3520 191.7704,319.1434 191.7704,324.9067 191.7704,330.6533 191.7704,337.1200" fill="none" stroke="#660066" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.6174,272.6106 291.5377,256.6903 294.1913,256.6903" fill="none" stroke="#eba6c9" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.6174,272.6106 274.7079,271.7010 263.7670,271.7010" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.6174,272.6106 278.4672,275.4603 278.4672,282.0101" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.6174,272.6106 282.2673,279.2604 285.5923,282.5854 290.3271,282.5854" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="275.6174,272.6106 281.5735,266.6545 281.5735,264.3705 281.5735,254.7537 281.5735,243.9567" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="282.4783,244.8615 289.6317,237.7081 289.6317,234.5461" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="280.6687,243.0519 287.0725,236.6480 287.0725,234.5461" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="281.5735,243.9567 276.2507,249.2794 271.4940,254.0362 266.7510,258.7791 263.7670,261.7631 263.7670,264.2343 263.7670,271.7010" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="281.5735,243.9567 286.0006,248.3838 289.9615,252.3447 294.1913,256.5745 294.1913,256.6903" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="281.5735,243.9567 273.8941,236.2773 267.1794,229.5626 267.1794,229.2815 267.1794,219.4104 267.1794,209.3744 267.1794,199.2456" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="288.3521,234.5461 294.7344,228.1638 295.4620,227.4362 303.7215,227.4362" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="288.3521,234.5461 279.0344,225.2284 279.0344,224.0657 279.0344,210.8239 279.0344,196.8696" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.7215,227.4362 308.6285,232.3432 313.0049,236.7196 316.3109,240.0256 317.8570,240.0256 324.1078,240.0256 330.9724,240.0256" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="303.7215,227.4362 308.3214,222.8362 311.5117,219.6459 312.8449,219.6459 318.7292,219.6459 313.6193,214.5361 308.5134,209.4302 303.4082,204.3249 301.6015,202.5183 301.6015,197.7960 301.6015,189.6654" fill="none" stroke="#4682b4" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="364.1450,388.3304 358.1290,382.3144 352.2036,376.3890 346.3704,370.5558 340.6001,364.7855 334.8858,359.0712 329.2398,353.4251 323.6594,347.8447 318.1140,342.2993 312.5965,336.7819 310.3221,334.5074 305.7721,334.5074 298.0413,334.5074 289.6431,334.5074" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.4179,307.1725 267.8699,306.7205 267.8699,298.4379" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.4179,307.1725 265.2790,309.3114 265.2790,311.2271" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.4179,307.1725 267.1649,306.9194 263.0423,306.9194" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.4179,307.1725 272.1862,302.4042 272.8780,301.7124 272.8780,295.8234" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.8699,298.4379 270.4845,295.8234 272.8780,295.8234" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.8699,298.4379 261.6936,304.6142 258.3432,304.6142" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="267.8699,298.4379 267.7256,298.2936 267.7256,294.0292" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.2790,311.2271 264.5115,311.9946 264.5115,317.7492 268.9744,322.2121 273.4167,326.6543 277.8625,331.1001 281.2698,334.5074 282.7512,334.5074 289.6431,334.5074" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.2790,311.2271 264.0746,310.0227 259.6691,310.0227" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.2790,311.2271 263.0423,308.9904 263.0423,306.9194" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.2790,311.2271 265.9859,311.9341 265.9859,319.6891 265.9859,328.3837" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.2790,311.2271 270.3183,306.1879 272.4184,304.0877 275.8373,304.0877 282.2266,304.0877 289.2094,304.0877" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="294.1913,256.6903 309.4990,241.3826 310.8560,240.0256 330.9724,240.0256" fill="none" stroke="#eba6c9" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="294.1913,256.6903 290.3271,260.5546 290.3271,264.4814 290.3271,273.0234 290.3271,282.5854" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.9724,240.0256 337.4301,246.4833 361.7084,246.4833 393.2310,246.4833 379.0766,232.3288 376.3596,229.6119 376.3596,213.4924" fill="none" stroke="#eba6c9" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="330.9724,240.0256 335.2852,244.3384 335.2852,249.2164 328.3763,256.1253 321.5532,262.9484 314.7652,269.7364 308.0040,276.4975 301.9161,282.5854 300.9909,282.5854 290.3271,282.5854" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="291.7952,288.1554 292.8323,289.1925 292.8323,294.0394 292.8323,300.2988" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292.7000,287.2506 291.6067,286.1573 291.6067,282.5854" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.8904,289.0602 289.0475,287.2173 289.0475,282.5854" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="291.7952,288.1554 290.4805,289.4701 290.4805,290.4865" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="291.7952,288.1554 296.0928,292.4530 305.4969,292.4530" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="291.7952,288.1554 297.3875,293.7477 297.3875,297.4846" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292.8323,300.2988 288.8136,296.2801 288.3568,295.8234 283.8259,295.8234 278.6490,295.8234 272.8780,295.8234" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292.8323,300.2988 289.2094,303.9217 289.2094,304.0877" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292.8323,300.2988 295.6465,297.4846 297.3875,297.4846" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="272.8780,295.8234 278.2148,290.4865 280.6699,290.4865 290.4805,290.4865" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="272.8780,295.8234 278.4672,290.2341 278.4672,282.0101" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="272.8780,295.8234 271.0839,294.0292 267.7256,294.0292" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.6166,292.9381 262.1746,294.3801 250.9584,294.3801" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.6166,292.9381 265.8961,290.6586 265.8961,287.4392 265.8961,280.9851" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.6166,292.9381 262.5991,293.9556 262.5991,303.5341" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.6166,292.9381 264.7077,294.0292 267.7256,294.0292" fill="none" stroke="#824100" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="251.8632,293.4752 249.6874,291.2994 249.6874,289.0591" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250.0536,295.2849 247.1282,292.3595 247.1282,289.0591" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250.9584,294.3801 255.6268,299.0484 258.3432,301.7649 258.3432,304.6142" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250.9584,294.3801 246.5796,298.7588 246.5796,306.9174" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.3271,282.5854 290.4805,282.7389 290.4805,290.4865" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.3271,282.5854 295.0472,287.3056 298.0039,287.3056 306.6101,287.3056 315.2579,287.3056 324.7886,287.3056" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.3271,282.5854 289.7518,282.0101 278.4672,282.0101" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="207.5657,329.1040 211.2034,332.7416 214.4987,336.0370 217.7908,339.3290 221.0803,342.6186 224.3511,345.8894 227.6052,349.1434 228.9258,350.4640 232.0846,350.4640" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="207.5657,329.1040 199.5497,337.1200 191.7704,337.1200" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="207.5657,329.1040 219.3743,317.2954 229.7523,306.9174 230.0293,306.9174 246.5796,306.9174" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="232.0846,350.4640 239.3255,343.2231 245.9027,336.6459 252.4546,330.0940 253.8291,328.7195 262.0899,328.7195" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="232.0846,350.4640 237.8195,356.1989 237.8739,356.1989 246.0716,356.1989" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="232.0846,350.4640 238.2919,344.2567 243.9521,338.5965 246.5796,335.9690 246.5796,331.6758 246.5796,323.6851 246.5796,315.7494 246.5796,306.9174" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="262.0899,328.7195 259.6691,326.2987 259.6691,322.9685 259.6691,316.8609 259.6691,310.0227" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="262.0899,328.7195 262.4257,328.3837 265.9859,328.3837" fill="none" stroke="#888888" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.6691,310.0227 262.7724,306.9194 263.0423,306.9194" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.6691,310.0227 262.4134,307.2784 262.5991,307.0928 262.5991,303.5341" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="259.6691,310.0227 256.5638,306.9174 246.5796,306.9174" fill="none" stroke="#ffffff" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.0423,306.9194 260.7371,304.6142 258.3432,304.6142" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.4805,290.4865 289.2094,291.7576 289.2094,304.0877" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.4969,292.4530 310.6442,287.3056 310.6939,287.3056 317.4023,287.3056 324.7886,287.3056" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.4969,292.4530 300.4652,297.4846 297.3875,297.4846" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="305.4969,292.4530 314.9550,301.9111 317.3813,304.3374 326.2283,304.3374 338.6470,304.3374 351.1937,304.3374 363.8138,304.3374" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="324.7886,287.3056 333.0553,279.0389 340.6356,271.4586 348.2842,263.8100 352.3299,259.7643 357.5345,259.7643 368.6158,259.7643 379.8338,259.7643" fill="none" stroke="#96bf0d" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="324.7886,287.3056 332.2700,294.7871 339.1118,301.6288 341.2034,303.7204 347.9656,303.7204 357.7632,303.7204 367.6327,303.7204 377.5757,303.7204 387.7620,303.7204 398.1869,303.7204 408.7400,303.7204 419.4648,303.7204 430.3297,303.7204 426.0230,308.0271 424.7675,309.2826 424.7675,313.5521" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="248.4078,289.0591 241.7848,282.4361 241.7848,276.2663 246.5685,271.4826 246.8103,271.4826 254.3886,271.4826" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="258.3432,304.6142 259.4233,303.5341 262.5991,303.5341" fill="none" stroke="#888888" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="258.3432,304.6142 256.0400,306.9174 246.5796,306.9174" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.9859,328.3837 268.8739,331.2716 268.8739,334.4664 268.8739,341.0667 268.8739,348.2902" fill="none" stroke="#ffdf00" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="268.8739,348.2902 275.3034,341.8607 281.1843,335.9797 282.6566,334.5074 289.6431,334.5074" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="268.8739,348.2902 260.9651,356.1989 259.1828,356.1989 246.0716,356.1989" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.7670,271.7010 267.7256,275.6596 267.7256,278.4211 267.7256,285.8836 267.7256,294.0292" fill="none" stroke="#67c0dd" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.7670,271.7010 265.8961,273.8301 265.8961,280.9851" fill="none" stroke="#fb0f0c" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="263.7670,271.7010 263.5486,271.4826 254.3886,271.4826" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.8961,280.9851 266.9211,282.0101 271.9754,282.0101 278.4672,282.0101" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.8961,280.9851 265.8777,280.9667 257.2153,280.9667 254.3886,278.1400 254.3886,271.4826" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="289.2094,304.0877 294.8398,309.7181 296.4386,311.3169 296.4386,317.0115" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="297.3875,297.4846 296.4386,298.4335 296.4386,307.0459 296.4386,317.0115" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="254.3886,271.4826 250.2016,267.2957 250.2016,264.1217 250.2016,255.7254 250.2016,247.2715 250.2016,238.7662 250.2016,230.2271 250.2016,221.6364 250.2016,212.9523 250.2016,204.2080" fill="none" stroke="#ed7b24" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="147.5035,406.0819 163.9441,389.6413 178.7006,374.8848 191.7704,361.8150 191.7704,359.8744 191.7704,337.1200" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="296.4386,317.0115 305.6537,326.2267 314.1619,334.7349 322.7280,343.3010 331.3714,351.9444 340.0991,360.6721 348.9050,369.4780 357.7702,378.3432 366.7066,387.2795 376.1678,396.7407 386.2905,406.8634 395.5055,416.0785 395.5055,417.7049 417.5696,439.7690 421.0726,443.2720 447.7551,443.2720" fill="none" stroke="#9c3293" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="296.4386,317.0115 289.6431,323.8070 289.6431,324.3296 289.6431,334.5074" fill="none" stroke="#939393" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="246.0716,356.1989 237.2039,365.0667 229.0949,373.1757 220.9414,381.3292 214.0547,388.2159 212.1894,388.2159 200.4718,388.2159 188.6342,388.2159" fill="none" stroke="#006400" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="279.0344,196.8696 278.5108,196.3459 278.5108,191.8209 280.6663,189.6654 301.6015,189.6654" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="301.6015,189.6654 313.2436,178.0233 324.0164,167.2505 330.8317,160.4352 336.7775,160.4352 328.0164,151.6742 325.8162,149.4740 325.8162,140.0488 335.0394,130.8257 344.3022,121.5629 346.7080,119.1570 356.4637,119.1570" fill="none" stroke="#015396" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="191.7704,337.1200 183.8014,329.1510 176.7015,322.0511 169.5615,314.9111 169.3581,314.7077 159.4814,314.7077 149.2101,314.7077 138.7551,314.7077 128.1831,314.7077 117.5402,314.7077 106.7499,314.7077 95.8317,314.7077 84.9019,314.7077 79.6412,309.4471 78.4781,309.4471 69.7803,309.4471 61.0278,309.4471 52.2449,309.4471" fill="none" stroke="#ff0000" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237.2039" cy="365.0667" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513281</title></circle>
+<circle cx="262.0899" cy="328.7195" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127346</title></circle>
+<circle cx="393.2310" cy="246.4833" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030284</title></circle>
+<circle cx="376.3596" cy="213.4924" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030286</title></circle>
+<circle cx="379.8338" cy="259.7643" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127372</title></circle>
+<circle cx="115.2046" cy="406.0819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n2112127610</title></circle>
+<circle cx="308.0040" cy="276.4975" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296730</title></circle>
+<circle cx="268.8739" cy="359.0977" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173549</title></circle>
+<circle cx="271.9754" cy="282.0101" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690738</title></circle>
+<circle cx="272.8780" cy="295.8234" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296738</title></circle>
+<circle cx="208.9914" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116646</title></circle>
+<circle cx="338.6470" cy="304.3374" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272006</title></circle>
+<circle cx="246.5796" cy="323.6851" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486976</title></circle>
+<circle cx="323.6594" cy="347.8447" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314568</title></circle>
+<circle cx="217.7908" cy="339.3290" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n12301152660</title></circle>
+<circle cx="263.7670" cy="264.2343" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314590</title></circle>
+<circle cx="250.2016" cy="247.2715" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690744</title></circle>
+<circle cx="318.7292" cy="219.6459" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310248072</title></circle>
+<circle cx="268.9744" cy="322.2121" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314578</title></circle>
+<circle cx="186.5716" cy="268.2107" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n13744780334</title></circle>
+<circle cx="447.7551" cy="443.2720" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:w35993045</title></circle>
+<circle cx="275.3034" cy="341.8607" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486987</title></circle>
+<circle cx="250.9584" cy="294.3801" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296743</title></circle>
+<circle cx="180.6384" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116648</title></circle>
+<circle cx="250.2016" cy="212.9523" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5306531886</title></circle>
+<circle cx="322.7280" cy="343.3010" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477091</title></circle>
+<circle cx="321.5532" cy="262.9484" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296728</title></circle>
+<circle cx="332.2700" cy="294.7871" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690731</title></circle>
+<circle cx="277.8625" cy="331.1001" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314576</title></circle>
+<circle cx="290.3271" cy="282.5854" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302313738</title></circle>
+<circle cx="191.7704" cy="277.9168" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311951000</title></circle>
+<circle cx="351.1937" cy="304.3374" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272007</title></circle>
+<circle cx="250.2016" cy="230.2271" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690746</title></circle>
+<circle cx="314.7652" cy="269.7364" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296729</title></circle>
+<circle cx="191.7704" cy="359.8744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310153778</title></circle>
+<circle cx="294.7344" cy="228.1638" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299262125</title></circle>
+<circle cx="275.8373" cy="304.0877" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271999</title></circle>
+<circle cx="379.0766" cy="232.3288" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030285</title></circle>
+<circle cx="315.2579" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690732</title></circle>
+<circle cx="267.1794" cy="229.2815" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307455076</title></circle>
+<circle cx="387.7620" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690725</title></circle>
+<circle cx="219.3743" cy="317.2954" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310153781</title></circle>
+<circle cx="335.0394" cy="130.8257" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127231</title></circle>
+<circle cx="279.0344" cy="224.0657" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127221</title></circle>
+<circle cx="190.7651" cy="272.4042" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311951001</title></circle>
+<circle cx="267.7256" cy="294.0292" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5423856839</title></circle>
+<circle cx="308.5134" cy="209.4302" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310248129</title></circle>
+<circle cx="84.9019" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202301</title></circle>
+<circle cx="318.1140" cy="342.2993" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314569</title></circle>
+<circle cx="191.7704" cy="295.6970" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950995</title></circle>
+<circle cx="263.0423" cy="306.9194" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127352</title></circle>
+<circle cx="211.2034" cy="332.7416" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127329</title></circle>
+<circle cx="191.7704" cy="283.8270" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950999</title></circle>
+<circle cx="265.8961" cy="280.9851" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271993</title></circle>
+<circle cx="335.2852" cy="249.2164" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296726</title></circle>
+<circle cx="357.5345" cy="259.7643" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127368</title></circle>
+<circle cx="106.7499" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202303</title></circle>
+<circle cx="224.3511" cy="345.8894" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127338</title></circle>
+<circle cx="212.1894" cy="388.2159" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513284</title></circle>
+<circle cx="238.2919" cy="344.2567" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486992</title></circle>
+<circle cx="298.0039" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690734</title></circle>
+<circle cx="207.5657" cy="329.1040" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127327</title></circle>
+<circle cx="197.7226" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116637</title></circle>
+<circle cx="288.3521" cy="234.5461" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299262124</title></circle>
+<circle cx="272.1862" cy="302.4042" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127354</title></circle>
+<circle cx="333.0553" cy="279.0389" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127365</title></circle>
+<circle cx="241.7848" cy="276.2663" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486979</title></circle>
+<circle cx="183.8014" cy="329.1510" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202311</title></circle>
+<circle cx="268.8739" cy="389.3165" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173552</title></circle>
+<circle cx="169.5615" cy="314.9111" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202309</title></circle>
+<circle cx="159.4814" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202308</title></circle>
+<circle cx="294.1913" cy="256.6903" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030275</title></circle>
+<circle cx="191.7704" cy="337.1200" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310153779</title></circle>
+<circle cx="191.7704" cy="324.9067" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950988</title></circle>
+<circle cx="278.6490" cy="295.8234" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296737</title></circle>
+<circle cx="290.3271" cy="264.4814" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477096</title></circle>
+<circle cx="289.6431" cy="324.3296" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n6187761909</title></circle>
+<circle cx="346.3704" cy="370.5558" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314564</title></circle>
+<circle cx="194.8776" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116647</title></circle>
+<circle cx="398.1869" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n1996921750</title></circle>
+<circle cx="290.3271" cy="273.0234" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477094</title></circle>
+<circle cx="263.7670" cy="271.7010" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271991</title></circle>
+<circle cx="178.7006" cy="374.8848" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310153777</title></circle>
+<circle cx="281.5735" cy="254.7537" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310126820</title></circle>
+<circle cx="268.8739" cy="341.0667" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173546</title></circle>
+<circle cx="291.7952" cy="288.1554" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296732</title></circle>
+<circle cx="191.7704" cy="289.7456" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950998</title></circle>
+<circle cx="286.0006" cy="248.3838" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307455072</title></circle>
+<circle cx="226.8311" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116640</title></circle>
+<circle cx="368.6158" cy="259.7643" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127371</title></circle>
+<circle cx="310.6939" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127361</title></circle>
+<circle cx="217.1385" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n6354922794</title></circle>
+<circle cx="245.2764" cy="444.8430" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n13247521654</title></circle>
+<circle cx="265.9859" cy="328.3837" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173544</title></circle>
+<circle cx="214.4987" cy="336.0370" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127330</title></circle>
+<circle cx="328.3763" cy="256.1253" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296727</title></circle>
+<circle cx="273.4167" cy="326.6543" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314577</title></circle>
+<circle cx="377.5757" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690726</title></circle>
+<circle cx="266.7510" cy="258.7791" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5301853069</title></circle>
+<circle cx="305.6537" cy="326.2267" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477093</title></circle>
+<circle cx="221.0803" cy="342.6186" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127337</title></circle>
+<circle cx="361.7084" cy="246.4833" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030283</title></circle>
+<circle cx="95.8317" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202302</title></circle>
+<circle cx="250.2016" cy="264.1217" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690742</title></circle>
+<circle cx="279.0344" cy="210.8239" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127222</title></circle>
+<circle cx="151.9549" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116650</title></circle>
+<circle cx="308.3214" cy="222.8362" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310233343</title></circle>
+<circle cx="339.1118" cy="301.6288" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690730</title></circle>
+<circle cx="222.9205" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116645</title></circle>
+<circle cx="292.8323" cy="300.2988" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296734</title></circle>
+<circle cx="267.4179" cy="307.1725" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314581</title></circle>
+<circle cx="278.4672" cy="282.0101" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690736</title></circle>
+<circle cx="254.3886" cy="271.4826" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690740</title></circle>
+<circle cx="426.0230" cy="308.0271" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304689520</title></circle>
+<circle cx="267.1794" cy="219.4104" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307455077</title></circle>
+<circle cx="313.0049" cy="236.7196" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296721</title></circle>
+<circle cx="268.8739" cy="369.0783" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173550</title></circle>
+<circle cx="356.4637" cy="119.1570" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127233</title></circle>
+<circle cx="187.8977" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116636</title></circle>
+<circle cx="123.1220" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116652</title></circle>
+<circle cx="79.7150" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116655</title></circle>
+<circle cx="424.7675" cy="313.5521" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304689519</title></circle>
+<circle cx="294.8398" cy="309.7181" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477095</title></circle>
+<circle cx="267.7256" cy="285.8836" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314587</title></circle>
+<circle cx="61.0278" cy="309.4471" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202298</title></circle>
+<circle cx="257.2153" cy="280.9667" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690739</title></circle>
+<circle cx="430.3297" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690721</title></circle>
+<circle cx="163.9441" cy="389.6413" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310153776</title></circle>
+<circle cx="176.7015" cy="322.0511" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202310</title></circle>
+<circle cx="234.6413" cy="434.2079" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116644</title></circle>
+<circle cx="207.4597" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116638</title></circle>
+<circle cx="326.2283" cy="304.3374" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272005</title></circle>
+<circle cx="314.9550" cy="301.9111" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272059</title></circle>
+<circle cx="188.6342" cy="388.2159" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513286</title></circle>
+<circle cx="352.2036" cy="376.3890" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:w708211482</title></circle>
+<circle cx="324.0164" cy="167.2505" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127227</title></circle>
+<circle cx="259.6691" cy="316.8609" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127348</title></circle>
+<circle cx="336.7775" cy="160.4352" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127228</title></circle>
+<circle cx="200.4718" cy="388.2159" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513285</title></circle>
+<circle cx="417.5696" cy="439.7690" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307497165</title></circle>
+<circle cx="408.7400" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690723</title></circle>
+<circle cx="250.2016" cy="221.6364" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690747</title></circle>
+<circle cx="230.0293" cy="306.9174" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310126818</title></circle>
+<circle cx="243.9521" cy="338.5965" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486974</title></circle>
+<circle cx="367.6327" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690727</title></circle>
+<circle cx="363.8138" cy="304.3374" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5330101189</title></circle>
+<circle cx="358.1290" cy="382.3144" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314562</title></circle>
+<circle cx="301.6015" cy="189.6654" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127225</title></circle>
+<circle cx="265.9859" cy="319.6891" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173543</title></circle>
+<circle cx="175.4564" cy="427.3880" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116635</title></circle>
+<circle cx="268.8739" cy="348.2902" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173547</title></circle>
+<circle cx="292.8323" cy="294.0394" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296733</title></circle>
+<circle cx="108.6560" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116653</title></circle>
+<circle cx="236.5780" cy="439.8293" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116641</title></circle>
+<circle cx="246.5796" cy="331.6758" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486975</title></circle>
+<circle cx="308.6285" cy="232.3432" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296020</title></circle>
+<circle cx="297.3875" cy="297.4846" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272003</title></circle>
+<circle cx="325.8162" cy="140.0488" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127230</title></circle>
+<circle cx="94.1442" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116654</title></circle>
+<circle cx="330.9724" cy="240.0256" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030279</title></circle>
+<circle cx="245.9027" cy="336.6459" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127343</title></circle>
+<circle cx="328.0164" cy="151.6742" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127229</title></circle>
+<circle cx="303.4082" cy="204.3249" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310248130</title></circle>
+<circle cx="282.7512" cy="334.5074" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5462590351</title></circle>
+<circle cx="329.2398" cy="353.4251" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314567</title></circle>
+<circle cx="267.1794" cy="209.3744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307455078</title></circle>
+<circle cx="248.4078" cy="289.0591" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173537</title></circle>
+<circle cx="278.5108" cy="191.8209" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127224</title></circle>
+<circle cx="138.7551" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202306</title></circle>
+<circle cx="281.1843" cy="335.9797" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486986</title></circle>
+<circle cx="83.8377" cy="414.0253" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116657</title></circle>
+<circle cx="262.5991" cy="303.5341" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271996</title></circle>
+<circle cx="305.7721" cy="334.5074" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314571</title></circle>
+<circle cx="78.4781" cy="309.4471" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202300</title></circle>
+<circle cx="275.6174" cy="272.6106" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n4998670036</title></circle>
+<circle cx="290.4805" cy="290.4865" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127357</title></circle>
+<circle cx="296.4386" cy="307.0459" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486982</title></circle>
+<circle cx="237.8739" cy="356.1989" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486991</title></circle>
+<circle cx="232.0846" cy="350.4640" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127340</title></circle>
+<circle cx="267.1794" cy="199.2456" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:w559228756</title></circle>
+<circle cx="289.6431" cy="334.5074" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n6186804853</title></circle>
+<circle cx="301.6015" cy="197.7960" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310233321</title></circle>
+<circle cx="268.8739" cy="334.4664" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173545</title></circle>
+<circle cx="229.0949" cy="373.1757" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513282</title></circle>
+<circle cx="137.5572" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116651</title></circle>
+<circle cx="130.6658" cy="406.0819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116629</title></circle>
+<circle cx="99.5308" cy="406.0819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n4912161023</title></circle>
+<circle cx="317.8570" cy="240.0256" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296722</title></circle>
+<circle cx="306.6101" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690733</title></circle>
+<circle cx="166.3173" cy="429.1744" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116649</title></circle>
+<circle cx="331.3714" cy="351.9444" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477090</title></circle>
+<circle cx="250.2016" cy="238.7662" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690745</title></circle>
+<circle cx="303.7215" cy="227.4362" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299262126</title></circle>
+<circle cx="309.4990" cy="241.3826" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302030277</title></circle>
+<circle cx="252.4546" cy="330.0940" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127344</title></circle>
+<circle cx="250.2016" cy="204.2080" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n6393976871</title></circle>
+<circle cx="246.0716" cy="356.1989" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486989</title></circle>
+<circle cx="281.5735" cy="243.9567" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299262123</title></circle>
+<circle cx="258.3432" cy="304.6142" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173541</title></circle>
+<circle cx="312.5965" cy="336.7819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314570</title></circle>
+<circle cx="191.7704" cy="301.6418" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950994</title></circle>
+<circle cx="83.8377" cy="422.4467" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116656</title></circle>
+<circle cx="191.7704" cy="330.6533" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950985</title></circle>
+<circle cx="117.5402" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202304</title></circle>
+<circle cx="191.7704" cy="319.1434" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950991</title></circle>
+<circle cx="300.9909" cy="282.5854" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296731</title></circle>
+<circle cx="246.5796" cy="306.9174" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304749212</title></circle>
+<circle cx="289.2094" cy="304.0877" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272001</title></circle>
+<circle cx="324.7886" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127363</title></circle>
+<circle cx="298.0413" cy="334.5074" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314572</title></circle>
+<circle cx="366.7066" cy="387.2795" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307497168</title></circle>
+<circle cx="52.2449" cy="309.4471" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202297</title></circle>
+<circle cx="259.6691" cy="322.9685" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127347</title></circle>
+<circle cx="147.5035" cy="406.0819" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116632</title></circle>
+<circle cx="246.5796" cy="315.7494" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486977</title></circle>
+<circle cx="289.9615" cy="252.3447" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477097</title></circle>
+<circle cx="265.8961" cy="287.4392" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271995</title></circle>
+<circle cx="317.4023" cy="287.3056" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127362</title></circle>
+<circle cx="282.2673" cy="279.2604" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486981</title></circle>
+<circle cx="149.2101" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202307</title></circle>
+<circle cx="282.2266" cy="304.0877" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303272000</title></circle>
+<circle cx="344.3022" cy="121.5629" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127232</title></circle>
+<circle cx="386.2905" cy="406.8634" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:w1081001149</title></circle>
+<circle cx="376.1678" cy="396.7407" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n13882017287</title></circle>
+<circle cx="395.5055" cy="417.7049" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:w445288558</title></circle>
+<circle cx="313.2436" cy="178.0233" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127226</title></circle>
+<circle cx="280.6699" cy="290.4865" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127356</title></circle>
+<circle cx="267.7256" cy="278.4211" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314588</title></circle>
+<circle cx="296.4386" cy="317.0115" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486983</title></circle>
+<circle cx="263.6166" cy="292.9381" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296740</title></circle>
+<circle cx="357.7632" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690728</title></circle>
+<circle cx="357.7702" cy="378.3432" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307497169</title></circle>
+<circle cx="258.3473" cy="405.7515" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173554</title></circle>
+<circle cx="268.8739" cy="379.1424" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173551</title></circle>
+<circle cx="419.4648" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690722</title></circle>
+<circle cx="220.9414" cy="381.3292" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305513283</title></circle>
+<circle cx="324.1078" cy="240.0256" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296724</title></circle>
+<circle cx="163.0863" cy="415.0179" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116634</title></circle>
+<circle cx="281.5735" cy="264.3705" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310126819</title></circle>
+<circle cx="262.4134" cy="307.2784" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271997</title></circle>
+<circle cx="283.8259" cy="295.8234" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296736</title></circle>
+<circle cx="270.3183" cy="306.1879" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303271998</title></circle>
+<circle cx="334.8858" cy="359.0712" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314566</title></circle>
+<circle cx="69.7803" cy="309.4471" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202299</title></circle>
+<circle cx="347.9656" cy="303.7204" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690729</title></circle>
+<circle cx="265.2790" cy="311.2271" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5301853067</title></circle>
+<circle cx="191.7704" cy="307.5219" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950993</title></circle>
+<circle cx="191.7704" cy="313.3520" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5311950992</title></circle>
+<circle cx="340.6356" cy="271.4586" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127366</title></circle>
+<circle cx="271.4940" cy="254.0362" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299261414</title></circle>
+<circle cx="264.5115" cy="317.7492" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314579</title></circle>
+<circle cx="348.2842" cy="263.8100" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127367</title></circle>
+<circle cx="279.0344" cy="196.8696" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310127223</title></circle>
+<circle cx="267.8699" cy="298.4379" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314583</title></circle>
+<circle cx="83.8377" cy="405.6294" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305116658</title></circle>
+<circle cx="239.3255" cy="343.2231" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127342</title></circle>
+<circle cx="259.1828" cy="356.1989" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486988</title></circle>
+<circle cx="276.2507" cy="249.2794" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5301853068</title></circle>
+<circle cx="340.0991" cy="360.6721" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307497171</title></circle>
+<circle cx="364.1450" cy="388.3304" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314561</title></circle>
+<circle cx="250.2016" cy="255.7254" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5304690743</title></circle>
+<circle cx="288.8136" cy="296.2801" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5302296735</title></circle>
+<circle cx="305.4969" cy="292.4530" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127359</title></circle>
+<circle cx="273.8941" cy="236.2773" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307455075</title></circle>
+<circle cx="128.1831" cy="314.7077" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5312202305</title></circle>
+<circle cx="255.6268" cy="299.0484" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173540</title></circle>
+<circle cx="246.8103" cy="271.4826" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305486980</title></circle>
+<circle cx="348.9050" cy="369.4780" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307497170</title></circle>
+<circle cx="340.6001" cy="364.7855" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5299314565</title></circle>
+<circle cx="250.9186" cy="413.1802" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5305025415</title></circle>
+<circle cx="265.7538" cy="398.3450" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303173553</title></circle>
+<circle cx="314.1619" cy="334.7349" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5307477092</title></circle>
+<circle cx="312.8449" cy="219.6459" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310233342</title></circle>
+<circle cx="227.6052" cy="349.1434" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127339</title></circle>
+<circle cx="313.6193" cy="214.5361" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5310248118</title></circle>
+<circle cx="259.6691" cy="310.0227" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>osm:n5303127351</title></circle></svg>

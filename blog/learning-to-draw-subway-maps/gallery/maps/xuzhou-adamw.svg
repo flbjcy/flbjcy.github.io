@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 500 520" role="img"><title>Xuzhou · 徐州 · AdamW · final 30,000 updates</title><rect x="0" y="20" width="500" height="520" fill="#fffbec"/><polyline points="190.1955,371.5193 195.5126,366.2021 206.5466,366.2021" fill="none" stroke="#793E8C" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="168.9895,479.7551 178.8843,469.8604 178.8843,454.3060 177.9812,453.4029 177.9812,431.7146 177.9812,408.7984 188.9881,397.7914 188.9881,397.1642 188.9881,381.0235 203.8095,366.2021 206.5466,366.2021" fill="none" stroke="#3080B7" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="382.4178,234.4586 363.2660,253.6105 361.1455,255.7309 338.2908,255.7309 312.5138,255.7309 286.9628,255.7309 261.6562,255.7309 250.0988,244.1734 238.7577,232.8324 235.4941,229.5688 222.5409,229.5688" fill="none" stroke="#CC0000" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="382.4178,234.4586 392.0734,244.1141 392.0734,257.0213 374.0257,275.0690 365.7001,283.3946 365.7001,296.8258 354.1828,308.3432 349.6368,312.8892 339.8128,312.8892 339.8128,329.8436 339.6502,330.0062" fill="none" stroke="#793E8C" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="222.5409,229.5688 213.0270,229.5688 206.3271,229.5688 204.3492,231.5467" fill="none" stroke="#CC0000" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="222.5409,229.5688 236.8442,215.2654 249.8904,202.2192 263.1358,188.9738 276.5233,175.5863 285.1284,166.9812 285.1284,159.8551 287.7144,157.2691 308.0594,157.2691 332.0306,157.2691" fill="none" stroke="#3080B7" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="222.5409,229.5688 222.5409,247.3264 222.5409,263.3364 222.5409,278.4085 224.6316,280.4992" fill="none" stroke="#3080B7" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.3492,231.5467 190.9624,244.9334 178.7497,257.1461 166.2906,269.6052 159.3222,276.5737 151.3582,276.5737 133.3985,276.5737 115.2884,276.5737 96.6826,276.5737" fill="none" stroke="#CC0000" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.3492,231.5467 204.3492,246.2824 204.3492,259.5329 204.3492,269.1459 207.0531,271.8498 215.9822,271.8498 224.6316,280.4992" fill="none" stroke="#EE782E" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.3492,231.5467 224.1100,211.7859 230.5615,205.3343 230.5615,189.0104 230.5615,163.3121 230.5615,137.3598 230.5615,111.0552 230.5615,84.2449" fill="none" stroke="#EE782E" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224.6316,280.4992 224.6316,300.0083 224.6316,317.8534 224.6316,335.8525 224.6316,348.1171 220.5723,352.1765 206.5466,366.2021" fill="none" stroke="#3080B7" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224.6316,280.4992 248.2774,280.4992 269.8485,280.4992 290.1432,280.4992 291.2847,281.6408 306.9567,297.3127 322.5939,312.9499 339.6502,330.0062" fill="none" stroke="#EE782E" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.5466,366.2021 223.6967,383.3522 229.8503,389.5058 243.2738,389.5058 265.6112,389.5058 288.0280,389.5058 310.4689,389.5058 332.9335,389.5058 339.6502,382.7891 339.6502,362.4249 339.6502,330.0062" fill="none" stroke="#793E8C" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="339.6502,330.0062 341.5211,331.8772 361.7526,331.8772 382.5316,331.8772 403.3174,331.8772" fill="none" stroke="#EE782E" stroke-width="1.8612" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="96.6826" cy="276.5737" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10762414</title></circle>
+<circle cx="115.2884" cy="276.5737" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618909</title></circle>
+<circle cx="133.3985" cy="276.5737" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618906</title></circle>
+<circle cx="151.3582" cy="276.5737" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618917</title></circle>
+<circle cx="166.2906" cy="269.6052" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618914</title></circle>
+<circle cx="178.7497" cy="257.1461" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618908</title></circle>
+<circle cx="190.9624" cy="244.9334" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618912</title></circle>
+<circle cx="204.3492" cy="231.5467" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618918</title></circle>
+<circle cx="213.0270" cy="229.5688" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618910</title></circle>
+<circle cx="222.5409" cy="229.5688" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618911</title></circle>
+<circle cx="238.7577" cy="232.8324" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618902</title></circle>
+<circle cx="250.0988" cy="244.1734" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618903</title></circle>
+<circle cx="261.6562" cy="255.7309" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618907</title></circle>
+<circle cx="286.9628" cy="255.7309" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618905</title></circle>
+<circle cx="312.5138" cy="255.7309" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618915</title></circle>
+<circle cx="338.2908" cy="255.7309" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618913</title></circle>
+<circle cx="363.2660" cy="253.6105" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618916</title></circle>
+<circle cx="382.4178" cy="234.4586" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10618904</title></circle>
+<circle cx="230.5615" cy="84.2449" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779348</title></circle>
+<circle cx="230.5615" cy="111.0552" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779351</title></circle>
+<circle cx="230.5615" cy="137.3598" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779350</title></circle>
+<circle cx="230.5615" cy="163.3121" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779362</title></circle>
+<circle cx="230.5615" cy="189.0104" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779355</title></circle>
+<circle cx="224.1100" cy="211.7859" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779354</title></circle>
+<circle cx="204.3492" cy="246.2824" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779352</title></circle>
+<circle cx="204.3492" cy="259.5329" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779363</title></circle>
+<circle cx="207.0531" cy="271.8498" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779356</title></circle>
+<circle cx="224.6316" cy="280.4992" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779228</title></circle>
+<circle cx="248.2774" cy="280.4992" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779346</title></circle>
+<circle cx="269.8485" cy="280.4992" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779359</title></circle>
+<circle cx="291.2847" cy="281.6408" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779353</title></circle>
+<circle cx="306.9567" cy="297.3127" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779360</title></circle>
+<circle cx="322.5939" cy="312.9499" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779357</title></circle>
+<circle cx="339.6502" cy="330.0062" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779358</title></circle>
+<circle cx="361.7526" cy="331.8772" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779349</title></circle>
+<circle cx="382.5316" cy="331.8772" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779347</title></circle>
+<circle cx="403.3174" cy="331.8772" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779361</title></circle>
+<circle cx="332.0306" cy="157.2691" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11476675</title></circle>
+<circle cx="308.0594" cy="157.2691" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11476676</title></circle>
+<circle cx="285.1284" cy="159.8551" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060211</title></circle>
+<circle cx="276.5233" cy="175.5863" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11476673</title></circle>
+<circle cx="263.1358" cy="188.9738" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09355005</title></circle>
+<circle cx="249.8904" cy="202.2192" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779227</title></circle>
+<circle cx="236.8442" cy="215.2654" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779229</title></circle>
+<circle cx="222.5409" cy="247.3264" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779231</title></circle>
+<circle cx="222.5409" cy="263.3364" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779223</title></circle>
+<circle cx="224.6316" cy="300.0083" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779232</title></circle>
+<circle cx="224.6316" cy="317.8534" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779225</title></circle>
+<circle cx="224.6316" cy="335.8525" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779235</title></circle>
+<circle cx="220.5723" cy="352.1765" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779230</title></circle>
+<circle cx="206.5466" cy="366.2021" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779234</title></circle>
+<circle cx="188.9881" cy="381.0235" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779224</title></circle>
+<circle cx="188.9881" cy="397.1642" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779226</title></circle>
+<circle cx="177.9812" cy="408.7984" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779222</title></circle>
+<circle cx="177.9812" cy="431.7146" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10841228</title></circle>
+<circle cx="178.8843" cy="454.3060" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV10779233</title></circle>
+<circle cx="168.9895" cy="479.7551" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09098615</title></circle>
+<circle cx="392.0734" cy="257.0213" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11451940</title></circle>
+<circle cx="374.0257" cy="275.0690" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060209</title></circle>
+<circle cx="365.7001" cy="296.8258" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060214</title></circle>
+<circle cx="354.1828" cy="308.3432" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11451927</title></circle>
+<circle cx="339.8128" cy="312.8892" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060210</title></circle>
+<circle cx="339.6502" cy="362.4249" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11451935</title></circle>
+<circle cx="332.9335" cy="389.5058" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060219</title></circle>
+<circle cx="310.4689" cy="389.5058" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060218</title></circle>
+<circle cx="288.0280" cy="389.5058" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060217</title></circle>
+<circle cx="265.6112" cy="389.5058" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060213</title></circle>
+<circle cx="243.2738" cy="389.5058" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV11451936</title></circle>
+<circle cx="223.6967" cy="383.3522" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060216</title></circle>
+<circle cx="190.1955" cy="371.5193" r="1.65" fill="#fffbec" stroke="#38372e" stroke-width=".7"><title>BV09060215</title></circle></svg>

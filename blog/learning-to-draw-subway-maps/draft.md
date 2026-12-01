@@ -42,7 +42,7 @@ The opening Boston example comes from the spacing model at 42,032 updates. It re
 
 London from the frozen spacing checkpoint. See the web article for Hong Kong, New York and Nanjing.
 
-The [full map gallery](gallery/) contains **114 network snapshots from both models**. Spacing (42,032 updates) is shown first. Select Control (41,000 updates) or Side by side to compare them on each city. Search by city, inspect the geographic input, or explore the coverage map. Training networks and reserved cities are labeled separately. The collection includes difficult results, rather than only the most attractive examples.
+The [full map gallery](gallery/) contains **329 network snapshots**, each with four generated drawings. Select a city to see all four alongside its geographic input, or search by English or local name. The collection includes difficult results as well as successful ones.
 
 The larger networks remain difficult. On these samples, the audit counts 81 introduced crossing pairs in London and 210 in New York. Transfer links are included in those counts, so they need interpretation, but the drawings still expose substantial layout failures.
 
@@ -64,11 +64,15 @@ The strongest saved control checkpoint is at **41,000 updates**. On the same sev
 | Spacing | 41,000 | 0.569 | 42 | 9 |
 | Spacing | 42,000 | 0.586 | 50 | 16 |
 
-The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the control option uses the saved 41,000-update checkpoint rather than the latest weights. Control selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities. The opening figures and default gallery view show the spacing model at 42,032 updates. That presentation choice does not establish that spacing wins across every network or metric.
+The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the control option uses the saved 41,000-update checkpoint rather than the latest weights. Control selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities. The opening figures and the first drawing in each gallery grid show the spacing model at 42,032 updates. That presentation choice does not establish that spacing wins across every network or metric.
 
 The control saved 42,853 updates and the spacing run saved 42,032. Both stopped cleanly before their six-hour allocations ended, but their continuation jobs were held by a cluster environment-loading error. These are the results available for this release, not completed 50,000-update runs. The earlier geometry-only experiment stopped at 34,273 updates and remains a historical comparison.
 
 The geometry cost combines several design penalties, so its absolute value has no universal meaning. Crossings are summed over the 14 sampled drawings and include tracks that already cross in the input. Close-pair counts identify stations that fall below the audit’s separation threshold. Lower scores help compare matched outputs, but do not by themselves establish that a map is ready to use.
+
+### A later optimizer comparison
+
+A later experiment added stronger penalties for changes in relative geographic order, overlapping routes and uneven station spacing. I completed two 30,000-update runs with these objectives, one with AdamW and one with OPAL using Claude Opus. Their final outputs are now included for every network in the [gallery](gallery/#city=boston). I examined Boston, Beijing, Wuxi, Xi’an and Macau in detail. Both use the same inputs and sampling setup. OPAL did not consistently improve the drawings. Boston’s Green Line still overlaps, and Wuxi’s northern branch remains too long. Earlier checkpoints also scored better on development networks, so finishing training did not make the last checkpoint the best. These results point back to the drawing constraints and decoder; an optimizer change alone did not resolve them.
 
 ### Architecture
 
