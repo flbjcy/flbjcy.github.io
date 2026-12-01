@@ -64,7 +64,7 @@ The strongest saved control checkpoint is at **41,000 updates**. On the same sev
 | Spacing | 41,000 | 0.569 | 42 | 9 |
 | Spacing | 42,000 | 0.586 | 50 | 16 |
 
-The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the control option uses the saved 41,000-update checkpoint rather than the latest weights. Control selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities. The opening figures and the first drawing in each gallery grid show the spacing model at 42,032 updates. That presentation choice does not establish that spacing wins across every network or metric.
+The next evaluation, at 42,000 updates, returns to 50 crossings. More training did not produce a steady improvement, so the earlier control comparison uses the saved 41,000-update checkpoint rather than the latest weights. Control selection used the development networks, before generating the gallery; it did not use Boston or the other reserved cities. The opening figures and the first drawing in each gallery grid show the spacing model at 42,032 updates. That presentation choice does not establish that spacing wins across every network or metric.
 
 The control saved 42,853 updates and the spacing run saved 42,032. Both stopped cleanly before their six-hour allocations ended, but their continuation jobs were held by a cluster environment-loading error. These are the results available for this release, not completed 50,000-update runs. The earlier geometry-only experiment stopped at 34,273 updates and remains a historical comparison.
 
@@ -73,6 +73,12 @@ The geometry cost combines several design penalties, so its absolute value has n
 ### A later optimizer comparison
 
 A later experiment added stronger penalties for changes in relative geographic order, overlapping routes and uneven station spacing. I completed two 30,000-update runs with these objectives, one with AdamW and one with OPAL using Claude Opus. Their final outputs are now included for every network in the [gallery](gallery/#city=boston). I examined Boston, Beijing, Wuxi, Xi’an and Macau in detail. Both use the same inputs and sampling setup. OPAL did not consistently improve the drawings. Boston’s Green Line still overlaps, and Wuxi’s northern branch remains too long. Earlier checkpoints also scored better on development networks, so finishing training did not make the last checkpoint the best. These results point back to the drawing constraints and decoder; an optimizer change alone did not resolve them.
+
+### The final straight-line experiment
+
+The last run completed 30,000 updates. It restricted where turns could occur, fitted longer straight sections and added junction-order checks. Rounded corners were allowed only when the drawing passed strict clearance checks. Its final output appears as Strict AdamW in the gallery. View all compares it with Spacing, AdamW and OPAL; the buttons also show each method separately.
+
+The stricter design did not improve the development set overall. Across seven networks and two seeds, measured crossings rose from 38 before training to 58 at the end, and only four of fourteen drawings passed the full readability gate. No rounded corners were accepted in that final development evaluation. The model could satisfy the basic connection and angle checks while still arranging branches poorly. This is the next problem to solve in the decoder.
 
 ### Architecture
 
